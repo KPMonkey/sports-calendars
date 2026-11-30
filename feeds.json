@@ -1,0 +1,22 @@
+{
+  "reminder_minutes": 60,
+  "feeds": [
+    {"slug": "miami-dolphins", "name": "Miami Dolphins", "prefix": "Dolphins", "source": "espn", "espn_path": "football/nfl", "team_id": "mia", "hours": 3.5, "espn_queries": ["", "seasontype=3", "season={next}"]},
+    {"slug": "nfl-primetime", "name": "NFL Prime Time (TNF/SNF/MNF)", "prefix": "NFL", "source": "espn_league", "espn_path": "football/nfl", "primetime": true, "hours": 3.5, "queries": ["seasontype=2&week={week}&dates={season}"], "weeks": [1, 18]},
+    {"slug": "nfl-playoffs", "name": "NFL Playoffs", "prefix": "NFL Playoffs", "source": "espn_league", "espn_path": "football/nfl", "note_in_title": true, "hours": 3.5, "allow_empty": true, "queries": ["seasontype=3&week={week}&dates={season}"], "weeks": [1, 5], "exclude": ["Pro Bowl", "AFC at NFC", "NFC at AFC", "AFC vs NFC", "NFC vs AFC"]},
+    {"slug": "purdue-football", "name": "Purdue Football", "prefix": "Purdue FB", "source": "espn", "espn_path": "football/college-football", "team_id": "2509", "hours": 3.5, "espn_queries": ["", "seasontype=3", "season={next}"]},
+    {"slug": "purdue-mens-basketball", "name": "Purdue Men's Basketball", "prefix": "Purdue MBB", "source": "espn", "espn_path": "basketball/mens-college-basketball", "team_id": "2509", "hours": 2, "espn_queries": ["", "seasontype=3"]},
+    {"slug": "purdue-volleyball", "name": "Purdue Volleyball", "prefix": "Purdue VB", "source": "espn", "espn_path": "volleyball/womens-college-volleyball", "team_id": "2509", "hours": 2, "espn_queries": ["", "seasontype=3"]},
+    {"slug": "purdue-womens-soccer", "name": "Purdue Women's Soccer", "prefix": "Purdue WSOC", "source": "purdue", "sport_id": 14, "hours": 2},
+    {"slug": "purdue-womens-basketball", "name": "Purdue Women's Basketball", "prefix": "Purdue WBB", "source": "espn", "espn_path": "basketball/womens-college-basketball", "team_id": "2509", "hours": 2, "espn_queries": ["", "seasontype=3"]},
+    {"slug": "usmnt", "name": "USMNT", "prefix": "USMNT", "source": "espn", "espn_path": "soccer/all", "team_id": "660", "hours": 2, "espn_queries": ["", "fixture=true"]},
+    {"slug": "uswnt", "name": "USWNT", "prefix": "USWNT", "source": "espn", "espn_path": "soccer/all", "team_id": "2765", "hours": 2, "espn_queries": ["", "fixture=true"]},
+    {"slug": "concacaf-nations-league", "name": "Concacaf Nations League", "prefix": "CNL", "source": "espn_league", "espn_path": "soccer/concacaf.nations.league", "hours": 2, "allow_empty": true, "queries": ["dates={year}", "dates={next}"]},
+    {"slug": "womens-world-cup-2027", "name": "FIFA Women's World Cup 2027", "prefix": "WWC", "source": "espn_league", "espn_path": "soccer/fifa.wwc", "hours": 2, "allow_empty": true, "queries": ["dates=2027"]},
+    {"slug": "nascar-cup", "name": "NASCAR Cup Series", "prefix": "Cup", "source": "nascar", "series_id": 1, "hours": 3.5},
+    {"slug": "nascar-oreilly", "name": "NASCAR O'Reilly Auto Parts Series", "prefix": "O'Reilly", "source": "nascar", "series_id": 2, "hours": 2.5},
+    {"slug": "nascar-truck", "name": "NASCAR Craftsman Truck Series", "prefix": "Truck", "source": "nascar", "series_id": 3, "hours": 2},
+    {"slug": "indycar", "name": "IndyCar", "prefix": "IndyCar", "source": "indycar", "hours": 2.5},
+    {"slug": "f1", "name": "Formula 1", "prefix": "F1", "source": "espn_sessions", "espn_path": "racing/f1", "hours": 2}
+  ]
+}
