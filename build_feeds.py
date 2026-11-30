@@ -483,7 +483,7 @@ table{{border-collapse:collapse;width:100%}}td{{padding:.6rem .4rem;border-botto
 input{{width:100%;font:12px monospace;padding:.3rem}}small{{color:#666}}
 </style></head><body>
 <h1>Sports Calendars</h1>
-<p>Subscribe once; games, times and TV update automatically. Rebuilt daily
+<p>Subscribe once; games, times and TV update automatically. Rebuilt twice a day
 (last run {status['updated'][:16].replace('T', ' ')} UTC).</p>
 <table>{''.join(rows)}</table>
 <h3>Reminders (60 min before)</h3>
