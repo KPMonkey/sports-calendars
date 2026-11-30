@@ -131,7 +131,7 @@ def espn_event(ev, feed, team_id=None, summary=None, comp=None):
         elif not team_id and home and away and _score(home) is not None:
             summary += f" ({_score(away)}-{_score(home)})"
     elif nets:
-        summary += f" ({' / '.join(nets)})"
+        summary += f" ({' / '.join(nets[:2])})"  # first two networks keep titles short
 
     venue = comp.get("venue") or ev.get("circuit") or {}
     addr = venue.get("address") or {}
