@@ -1,0 +1,503 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IndyCar
+X-WR-CALDESC:IndyCar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:indycar-677362a976b6@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260301T170000Z
+DTEND:20260301T193000Z
+SUMMARY:IndyCar: Firestone Grand Prix of St. Petersburg
+LOCATION:Streets of St. Petersburg\, St. Petersburg\, Florida
+DESCRIPTION:Streets of St. Petersburg\nSt. Petersburg\, Florida\nTV: Fox\, 
+ FOX One
+URL:https://www.indycar.com/Schedule/2026/St-Petersburg
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Firestone Grand Prix of St. Petersburg
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-5bd83d6cf462@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260307T200000Z
+DTEND:20260307T223000Z
+SUMMARY:IndyCar: Good Ranchers 250
+LOCATION:Phoenix Raceway\, Avondale\, Arizona
+DESCRIPTION:Phoenix Raceway\nAvondale\, Arizona\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Phoenix
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Good Ranchers 250
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-4d1449ed97e5@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260315T153000Z
+DTEND:20260315T180000Z
+SUMMARY:IndyCar: Java House Grand Prix of Arlington
+LOCATION:Streets of Arlington\, Arlington\, Texas
+DESCRIPTION:Streets of Arlington\nArlington\, Texas\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Arlington
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Java House Grand Prix of Arlington
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-844a817e159e@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260329T170000Z
+DTEND:20260329T193000Z
+SUMMARY:IndyCar: Children's of Alabama Indy Grand Prix
+LOCATION:Barber Motorsports Park\, Birmingham\, Alabama
+DESCRIPTION:Barber Motorsports Park\nBirmingham\, Alabama\nTV: Fox\, FOX On
+ e
+URL:https://www.indycar.com/Schedule/2026/Barber
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Children's of Alabama Indy Grand Prix
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-f3c9d770a11b@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260419T213000Z
+DTEND:20260420T000000Z
+SUMMARY:IndyCar: Acura Grand Prix of Long Beach
+LOCATION:Streets of Long Beach\, Long Beach\, California
+DESCRIPTION:Streets of Long Beach\nLong Beach\, California\nTV: Fox\, FOX O
+ ne
+URL:https://www.indycar.com/Schedule/2026/Long-Beach
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Acura Grand Prix of Long Beach
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-919376a6906e@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260509T203000Z
+DTEND:20260509T230000Z
+SUMMARY:IndyCar: Sonsio Grand Prix
+LOCATION:IMS Road Course\, Indianapolis\, Indiana
+DESCRIPTION:IMS Road Course\nIndianapolis\, Indiana\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Indianapolis
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Sonsio Grand Prix
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-f8cb5867f4e3@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260524T140000Z
+DTEND:20260524T163000Z
+SUMMARY:IndyCar: 110th Running of the Indianapolis 500
+LOCATION:Indianapolis Motor Speedway\, Indianapolis\, Indiana
+DESCRIPTION:Indianapolis Motor Speedway\nIndianapolis\, Indiana\nTV: Fox\, 
+ FOX One
+URL:https://www.indycar.com/Schedule/2026/Indianapolis-500
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: 110th Running of the Indianapolis 500
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-33a50d4a4b08@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260531T163000Z
+DTEND:20260531T190000Z
+SUMMARY:IndyCar: Chevrolet Detroit Grand Prix
+LOCATION:Streets of Detroit\, Detroit\, Michigan
+DESCRIPTION:Streets of Detroit\nDetroit\, Michigan\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Detroit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Chevrolet Detroit Grand Prix
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-2eb9ccfc9b6a@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260608T010000Z
+DTEND:20260608T033000Z
+SUMMARY:IndyCar: Bommarito Automotive Group 500
+LOCATION:World Wide Technology Raceway\, Madison\, Illinois
+DESCRIPTION:World Wide Technology Raceway\nMadison\, Illinois\nTV: Fox\, FO
+ X One
+URL:https://www.indycar.com/Schedule/2026/WWTR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Bommarito Automotive Group 500
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-aca89df7defb@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260621T180000Z
+DTEND:20260621T203000Z
+SUMMARY:IndyCar: XPEL Grand Prix at Road America
+LOCATION:Road America\, Elkhart Lake\, Wisconsin
+DESCRIPTION:Road America\nElkhart Lake\, Wisconsin\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Road-America
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: XPEL Grand Prix at Road America
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-cbd18f94da7e@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260705T163000Z
+DTEND:20260705T190000Z
+SUMMARY:IndyCar: Honda Indy 200 at Mid-Ohio
+LOCATION:Mid-Ohio Sports Car Course\, Lexington\, Ohio
+DESCRIPTION:Mid-Ohio Sports Car Course\nLexington\, Ohio\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Mid-Ohio
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Honda Indy 200 at Mid-Ohio
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-470bf1db86aa@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260720T190000Z
+DTEND:20260720T213000Z
+SUMMARY:IndyCar: Borchetta Bourbon Music City Grand Prix
+LOCATION:Nashville Superspeedway\, Lebanon\, Tennessee
+DESCRIPTION:Nashville Superspeedway\nLebanon\, Tennessee\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Nashville
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Borchetta Bourbon Music City Grand Prix
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-b7eb9285a30f@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260809T200000Z
+DTEND:20260809T223000Z
+SUMMARY:IndyCar: OnlyBulls Grand Prix of Portland
+LOCATION:Portland International Raceway\, Portland\, Oregon
+DESCRIPTION:Portland International Raceway\nPortland\, Oregon\nTV: Fox\, FO
+ X One
+URL:https://www.indycar.com/Schedule/2026/Portland
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: OnlyBulls Grand Prix of Portland
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-1cdefc8679e9@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260816T160000Z
+DTEND:20260816T183000Z
+SUMMARY:IndyCar: Ontario Honda Dealers Indy at Markham
+LOCATION:Streets of Markham\, Markham\, Ontario
+DESCRIPTION:Streets of Markham\nMarkham\, Ontario\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Markham
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Ontario Honda Dealers Indy at Markham
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-e20ecbf54507@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260823T153000Z
+DTEND:20260823T180000Z
+SUMMARY:IndyCar: Freedom 250 Grand Prix of Washington DC
+LOCATION:Streets of Washington\, Washington\, D.C.
+DESCRIPTION:Streets of Washington\nWashington\, D.C.\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Washington-DC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Freedom 250 Grand Prix of Washington DC
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-09f809a9dcd8@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260830T170000Z
+DTEND:20260830T193000Z
+SUMMARY:IndyCar: Snap-on Milwaukee Mile 250
+LOCATION:Milwaukee Mile\, West Allis\, Wisconsin
+DESCRIPTION:Milwaukee Mile\nWest Allis\, Wisconsin\nTV: Fox\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Milwaukee-Race2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Snap-on Milwaukee Mile 250
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-b683232de1ab@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260830T220000Z
+DTEND:20260831T003000Z
+SUMMARY:IndyCar: Snap-on Makers and Fixers 250
+LOCATION:Milwaukee Mile\, West Allis\, Wisconsin
+DESCRIPTION:Milwaukee Mile\nWest Allis\, Wisconsin\nTV: FS1\, FOX One
+URL:https://www.indycar.com/Schedule/2026/Milwaukee-Race1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Snap-on Makers and Fixers 250
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-3d975d8145ae@indycar
+DTSTAMP:20261130T162010Z
+DTSTART:20260906T183000Z
+DTEND:20260906T210000Z
+SUMMARY:IndyCar: Mission Foods Grand Prix of Monterey
+LOCATION:WeatherTech Raceway Laguna Seca\, Monterey\, California
+DESCRIPTION:WeatherTech Raceway Laguna Seca\nMonterey\, California\nTV: Fox
+ \, FOX One
+URL:https://www.indycar.com/Schedule/2026/Laguna-Seca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IndyCar: Mission Foods Grand Prix of Monterey
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-0131080fe67e@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Streets of St. Petersburg (Fox / FOX One)
+LOCATION:Streets of St. Petersburg\, St. Petersburg\, Florida
+DESCRIPTION:Streets of St. Petersburg\nSt. Petersburg\, Florida\nTV: Fox\, 
+ FOX One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/St-Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-66e1ab1fefb9@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Phoenix Raceway (Fox / FOX One)
+LOCATION:Phoenix Raceway\, Avondale\, Arizona
+DESCRIPTION:Phoenix Raceway\nAvondale\, Arizona\nTV: Fox\, FOX One\nStart t
+ ime TBD
+URL:https://www.indycar.com/Schedule/2027/Phoenix
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-9bec6da04cc4@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Streets of Arlington (Fox / FOX One)
+LOCATION:Streets of Arlington\, Arlington\, Texas
+DESCRIPTION:Streets of Arlington\nArlington\, Texas\nTV: Fox\, FOX One\nSta
+ rt time TBD
+URL:https://www.indycar.com/Schedule/2027/Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-0ba2a652c1e4@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Barber Motorsports Park (Fox / FOX One)
+LOCATION:Barber Motorsports Park\, Birmingham\, Alabama
+DESCRIPTION:Barber Motorsports Park\nBirmingham\, Alabama\nTV: Fox\, FOX On
+ e\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Barber
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-c6aea43004f6@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Streets of Long Beach (Fox / FOX One)
+LOCATION:Streets of Long Beach\, Long Beach\, California
+DESCRIPTION:Streets of Long Beach\nLong Beach\, California\nTV: Fox\, FOX O
+ ne\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Long-Beach
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-ecb6199703ad@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Kansas Speedway (Fox / FOX One)
+LOCATION:Kansas Speedway\, Kansas City\, Kansas
+DESCRIPTION:Kansas Speedway\nKansas City\, Kansas\nTV: Fox\, FOX One\nStart
+  time TBD
+URL:https://www.indycar.com/Schedule/2027/Kansas
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-1477e073419a@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Indianapolis Motor Speedway Road Course (Fox / FOX One)
+LOCATION:IMS Road Course\, Indianapolis\, Indiana
+DESCRIPTION:IMS Road Course\nIndianapolis\, Indiana\nTV: Fox\, FOX One\nSta
+ rt time TBD
+URL:https://www.indycar.com/Schedule/2027/Indianapolis
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-59696a456abe@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: 111th Running of the Indianapolis 500 (Fox / FOX One)
+LOCATION:Indianapolis Motor Speedway\, Indianapolis\, Indiana
+DESCRIPTION:Indianapolis Motor Speedway\nIndianapolis\, Indiana\nTV: Fox\, 
+ FOX One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Indianapolis-500
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-483a50fd7a15@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Streets of Detroit (Fox / FOX One)
+LOCATION:Streets of Detroit\, Detroit\, Michigan
+DESCRIPTION:Streets of Detroit\nDetroit\, Michigan\nTV: Fox\, FOX One\nStar
+ t time TBD
+URL:https://www.indycar.com/Schedule/2027/Detroit
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-40b575a898eb@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: World Wide Technology Raceway (Fox / FOX One)
+LOCATION:World Wide Technology Raceway\, Madison\, Illinois
+DESCRIPTION:World Wide Technology Raceway\nMadison\, Illinois\nTV: Fox\, FO
+ X One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/WWTR
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-bd309346d677@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Road America (Fox / FOX One)
+LOCATION:Road America\, Elkhart Lake\, Wisconsin
+DESCRIPTION:Road America\nElkhart Lake\, Wisconsin\nTV: Fox\, FOX One\nStar
+ t time TBD
+URL:https://www.indycar.com/Schedule/2027/Road-America
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-203db6d75339@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Mid-Ohio Sports Car Course (Fox / FOX One)
+LOCATION:Mid-Ohio Sports Car Course\, Lexington\, Ohio
+DESCRIPTION:Mid-Ohio Sports Car Course\nLexington\, Ohio\nTV: Fox\, FOX One
+ \nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Mid-Ohio
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-c87c3bd295c4@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Circuit de Barcelona-Catalunya (Fox / FOX One)
+LOCATION:Circuit de Barcelona-Catalunya\, Barcelona\, Spain
+DESCRIPTION:Circuit de Barcelona-Catalunya\nBarcelona\, Spain\nTV: Fox\, FO
+ X One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-9639830a8749@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Portland International Raceway (Fox / FOX One)
+LOCATION:Portland International Raceway\, Portland\, Oregon
+DESCRIPTION:Portland International Raceway\nPortland\, Oregon\nTV: Fox\, FO
+ X One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Portland
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-eeb4cb1778c3@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Streets of Markham (Fox / FOX One)
+LOCATION:Streets of Markham\, Markham\, Ontario
+DESCRIPTION:Streets of Markham\nMarkham\, Ontario\nTV: Fox\, FOX One\nStart
+  time TBD
+URL:https://www.indycar.com/Schedule/2027/Markham
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-b268f647a5b8@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Milwaukee Mile - Race 1 (Fox / FOX One)
+LOCATION:Milwaukee Mile\, West Allis\, Wisconsin
+DESCRIPTION:Milwaukee Mile\nWest Allis\, Wisconsin\nTV: Fox\, FOX One\nStar
+ t time TBD
+URL:https://www.indycar.com/Schedule/2027/Milwaukee-Race1
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-b5b8bc7c7842@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: Milwaukee Mile - Race 2 (Fox / FOX One)
+LOCATION:Milwaukee Mile\, West Allis\, Wisconsin
+DESCRIPTION:Milwaukee Mile\nWest Allis\, Wisconsin\nTV: Fox\, FOX One\nStar
+ t time TBD
+URL:https://www.indycar.com/Schedule/2027/Milwaukee-Race2
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-4b51a6474733@indycar
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:IndyCar: WeatherTech Raceway Laguna Seca (Fox / FOX One)
+LOCATION:WeatherTech Raceway Laguna Seca\, Monterey\, California
+DESCRIPTION:WeatherTech Raceway Laguna Seca\nMonterey\, California\nTV: Fox
+ \, FOX One\nStart time TBD
+URL:https://www.indycar.com/Schedule/2027/Laguna-Seca
+END:VEVENT
+END:VCALENDAR

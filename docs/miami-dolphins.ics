@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miami Dolphins
+X-WR-CALDESC:Miami Dolphins
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401872928@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+SUMMARY:Dolphins @ Raiders (L 13-27)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Miami Dolphins at Las Vegas Raiders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872928/dolphins-raiders
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Raiders (L 13-27)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872942@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20260920T202500Z
+DTEND:20260920T235500Z
+SUMMARY:Dolphins @ 49ers (L 13-35)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Miami Dolphins at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ 49ers (L 13-35)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872952@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:Dolphins vs Chiefs (L 10-24)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Kansas City Chiefs at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872952/chiefs-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Chiefs (L 10-24)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872974@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T200500Z
+DTEND:20261004T233500Z
+SUMMARY:Dolphins @ Vikings (L 10-15)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Miami Dolphins at Minnesota Vikings\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Vikings (L 10-15)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872982@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:Dolphins vs Bengals (L 24-31)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Cincinnati Bengals at Miami Dolphins\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Bengals (L 24-31)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873015@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:Dolphins @ Jets (W 28-25)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Miami Dolphins at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873015/dolphins-jets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Jets (W 28-25)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873034@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261101T212500Z
+DTEND:20261102T005500Z
+SUMMARY:Dolphins vs Patriots (L 19-24)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New England Patriots at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873034/patriots-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Patriots (L 19-24)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873042@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:Dolphins vs Lions (L 9-19)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Detroit Lions at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Lions (L 9-19)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873059@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:Dolphins @ Colts (L 22-24)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Miami Dolphins at Indianapolis Colts\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873059/dolphins-colts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Colts (L 22-24)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873070@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:Dolphins @ Bills (L 9-26)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Miami Dolphins at Buffalo Bills\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Bills (L 9-26)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873089@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:Dolphins vs Jets (L 12-23)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New York Jets at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Jets (L 12-23)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873103@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261206T210500Z
+DTEND:20261207T003500Z
+SUMMARY:Dolphins @ Broncos (Fox)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Miami Dolphins at Denver Broncos\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Broncos (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873111@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:Dolphins vs Bears (CBS)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Chicago Bears at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Bears (CBS)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873133@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:Dolphins @ Packers (Fox)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Miami Dolphins at Green Bay Packers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins @ Packers (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873150@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:Dolphins vs Chargers (Fox)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Los Angeles Chargers at Miami Dolphins\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Chargers (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873161@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:Dolphins vs Bills (CBS)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Buffalo Bills at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dolphins vs Bills (CBS)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873180@miami-dolphins
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Dolphins @ Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Flex Game: 1/9 or 1/10\nMiami Dolphins at New England Patriots\
+ nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots
+END:VEVENT
+END:VCALENDAR

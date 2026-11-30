@@ -1,0 +1,1687 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concacaf Nations League
+X-WR-CALDESC:Concacaf Nations League
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401900641@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260923T190000Z
+DTEND:20260923T210000Z
+SUMMARY:CNL: Montserrat @ Turks and Caicos (2-0)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:Montserrat at Turks and Caicos Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900641/montserrat-turks-a
+ nd-caicos-islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Montserrat @ Turks and Caicos (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900639@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260923T200000Z
+DTEND:20260923T220000Z
+SUMMARY:CNL: St. Martin @ Bahamas (8-0)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:St. Martin at Bahamas
+URL:https://www.espn.com/soccer/match/_/gameId/401900639/st-martin-bahamas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St. Martin @ Bahamas (8-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900640@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260923T230000Z
+DTEND:20260924T010000Z
+SUMMARY:CNL: Antigua Barbuda @ Aruba (0-1)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Antigua and Barbuda at Aruba
+URL:https://www.espn.com/soccer/match/_/gameId/401900640/antigua-and-barbud
+ a-aruba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Antigua Barbuda @ Aruba (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900635@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260924T190000Z
+DTEND:20260924T210000Z
+SUMMARY:CNL: Guyana @ Puerto Rico (1-0)
+LOCATION:Windsor Park\, Roseau\, Roseau\, Dominica
+DESCRIPTION:Guyana at Puerto Rico
+URL:https://www.espn.com/soccer/match/_/gameId/401900635/guyana-puerto-rico
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guyana @ Puerto Rico (1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900637@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T000000Z
+DTEND:20260925T020000Z
+SUMMARY:CNL: Nicaragua @ Dominican Rep (2-3)
+LOCATION:Estadio Cibao\, Santiago\, Dominican Republic
+DESCRIPTION:Nicaragua at Dominican Republic
+URL:https://www.espn.com/soccer/match/_/gameId/401900637/nicaragua-dominica
+ n-republic
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Nicaragua @ Dominican Rep (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900634@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T001000Z
+DTEND:20260925T021000Z
+SUMMARY:CNL: Dominica @ Cayman Isl (0-0)
+LOCATION:Windsor Park\, Roseau\, Roseau\, Dominica
+DESCRIPTION:Dominica at Cayman Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900634/dominica-cayman-is
+ lands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Dominica @ Cayman Isl (0-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900636@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T002000Z
+DTEND:20260925T022000Z
+SUMMARY:CNL: Trin & Tob @ Haiti (2-3)
+LOCATION:Sabina Park\, Sabina Park\, Jamaica
+DESCRIPTION:Trinidad and Tobago at Haiti
+URL:https://www.espn.com/soccer/match/_/gameId/401900636/trinidad-and-tobag
+ o-haiti
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Trin & Tob @ Haiti (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900638@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T020000Z
+DTEND:20260925T040000Z
+SUMMARY:CNL: Curaçao @ Costa Rica (4-3)
+LOCATION:Estadio Ricardo Saprissa\, Estadio Nacional de Costa Rica\, Costa 
+ Rica
+DESCRIPTION:Curaçao at Costa Rica
+URL:https://www.espn.com/soccer/match/_/gameId/401900638/curacao-costa-rica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Curaçao @ Costa Rica (4-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900630@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T190000Z
+DTEND:20260925T210000Z
+SUMMARY:CNL: Guadeloupe @ Bermuda (2-1)
+LOCATION:Beausejour Stadium\, Gros Islet\, St Lucia
+DESCRIPTION:Guadeloupe at Bermuda
+URL:https://www.espn.com/soccer/match/_/gameId/401900630/guadeloupe-bermuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guadeloupe @ Bermuda (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900628@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260925T210000Z
+DTEND:20260925T230000Z
+SUMMARY:CNL: Cuba @ Grenada (3-0)
+LOCATION:SKNFA Technical Centre\, Basseterre\, St Kitts and Nevis
+DESCRIPTION:Cuba at Grenada
+URL:https://www.espn.com/soccer/match/_/gameId/401900628/cuba-grenada
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cuba @ Grenada (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900627@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T000000Z
+DTEND:20260926T020000Z
+SUMMARY:CNL: St Kitts & Nevis @ Bonaire (2-1)
+LOCATION:SKNFA Technical Centre\, Basseterre\, St Kitts and Nevis
+DESCRIPTION:St. Kitts and Nevis at Bonaire
+URL:https://www.espn.com/soccer/match/_/gameId/401900627/st-kitts-and-nevis
+ -bonaire
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Kitts & Nevis @ Bonaire (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900629@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T000000Z
+DTEND:20260926T020000Z
+SUMMARY:CNL: St Lucia @ Barbados (0-2)
+LOCATION:Beausejour Stadium\, Gros Islet\, St Lucia
+DESCRIPTION:St. Lucia at Barbados
+URL:https://www.espn.com/soccer/match/_/gameId/401900629/st-lucia-barbados
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Lucia @ Barbados (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900631@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T000000Z
+DTEND:20260926T020000Z
+SUMMARY:CNL: Guatemala @ Jamaica (2-3)
+LOCATION:Independence Park\, Sabina Park\, Jamaica
+DESCRIPTION:Guatemala at Jamaica
+URL:https://www.espn.com/soccer/match/_/gameId/401900631/guatemala-jamaica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guatemala @ Jamaica (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900633@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T010000Z
+DTEND:20260926T030000Z
+SUMMARY:CNL: Suriname @ Honduras (3-2)
+LOCATION:Estadio José de la Paz Herrera Uclés\, Estadio Nacional Chelato 
+ Uclés\, Honduras
+DESCRIPTION:Suriname at Honduras
+URL:https://www.espn.com/soccer/match/_/gameId/401900633/suriname-honduras
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Suriname @ Honduras (3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900632@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T030000Z
+DTEND:20260926T050000Z
+SUMMARY:CNL: Martinique @ El Salvador (1-3)
+LOCATION:Estadio Mágico González\, San Salvador\, El Salvador
+DESCRIPTION:Martinique at El Salvador
+URL:https://www.espn.com/soccer/match/_/gameId/401900632/martinique-el-salv
+ ador
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Martinique @ El Salvador (1-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900624@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T190000Z
+DTEND:20260926T210000Z
+SUMMARY:CNL: Br Virgin Isl @ Montserrat (0-3)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:British Virgin Islands at Montserrat
+URL:https://www.espn.com/soccer/match/_/gameId/401900624/british-virgin-isl
+ ands-montserrat
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Br Virgin Isl @ Montserrat (0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900622@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T200000Z
+DTEND:20260926T220000Z
+SUMMARY:CNL: US Virgin Isl @ St. Martin (2-0)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:US Virgin Islands at St. Martin
+URL:https://www.espn.com/soccer/match/_/gameId/401900622/us-virgin-islands-
+ st-martin
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: US Virgin Isl @ St. Martin (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900626@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T210000Z
+DTEND:20260926T230000Z
+SUMMARY:CNL: French Guiana @ St. Vincent  (1-2)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:French Guiana at St. Vincent and the Grenadines
+URL:https://www.espn.com/soccer/match/_/gameId/401900626/french-guiana-st-v
+ incent-and-the-grenadines
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: French Guiana @ St. Vincent  (1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900623@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T230000Z
+DTEND:20260927T010000Z
+SUMMARY:CNL: Anguilla @ Antigua Barbuda (0-5)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Anguilla at Antigua and Barbuda
+URL:https://www.espn.com/soccer/match/_/gameId/401900623/anguilla-antigua-a
+ nd-barbuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Anguilla @ Antigua Barbuda (0-5)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900625@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260927T020000Z
+DTEND:20260927T040000Z
+SUMMARY:CNL: Belize @ Sint Maarten (1-0)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:Belize at Sint Maarten
+URL:https://www.espn.com/soccer/match/_/gameId/401900625/belize-sint-maarte
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Belize @ Sint Maarten (1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900621@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260927T190000Z
+DTEND:20260927T210000Z
+SUMMARY:CNL: Cayman Isl @ Guyana (0-2)
+LOCATION:Windsor Park\, Roseau\, Roseau\, Dominica
+DESCRIPTION:Cayman Islands at Guyana
+URL:https://www.espn.com/soccer/match/_/gameId/401900621/cayman-islands-guy
+ ana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cayman Isl @ Guyana (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900619@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260927T230000Z
+DTEND:20260928T010000Z
+SUMMARY:CNL: Costa Rica @ Haiti (0-2)
+LOCATION:Sabina Park\, Sabina Park\, Jamaica
+DESCRIPTION:Costa Rica at Haiti
+URL:https://www.espn.com/soccer/match/_/gameId/401900619/costa-rica-haiti
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Costa Rica @ Haiti (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900618@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T000000Z
+DTEND:20260928T020000Z
+SUMMARY:CNL: Nicaragua @ Curaçao (1-6)
+LOCATION:Stadion Ergilio Hato\, Willemstad\, Curaçao
+DESCRIPTION:Nicaragua at Curaçao
+URL:https://www.espn.com/soccer/match/_/gameId/401900618/nicaragua-curacao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Nicaragua @ Curaçao (1-6)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900620@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T000000Z
+DTEND:20260928T020000Z
+SUMMARY:CNL: Puerto Rico @ Dominica (2-0)
+LOCATION:Windsor Park\, Roseau\, Roseau\, Dominica
+DESCRIPTION:Puerto Rico at Dominica
+URL:https://www.espn.com/soccer/match/_/gameId/401900620/puerto-rico-domini
+ ca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Puerto Rico @ Dominica (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900617@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T010000Z
+DTEND:20260928T030000Z
+SUMMARY:CNL: Dominican Rep @ Trin & Tob (2-1)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:Dominican Republic at Trinidad and Tobago
+URL:https://www.espn.com/soccer/match/_/gameId/401900617/dominican-republic
+ -trinidad-and-tobago
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Dominican Rep @ Trin & Tob (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900616@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T190000Z
+DTEND:20260928T210000Z
+SUMMARY:CNL: Barbados @ Guadeloupe (2-2)
+LOCATION:Beausejour Stadium\, Gros Islet\, St Lucia
+DESCRIPTION:Barbados at Guadeloupe
+URL:https://www.espn.com/soccer/match/_/gameId/401900616/barbados-guadeloup
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Barbados @ Guadeloupe (2-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900614@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T210000Z
+DTEND:20260928T230000Z
+SUMMARY:CNL: Bonaire @ Cuba (0-2)
+LOCATION:SKNFA Technical Centre\, Basseterre\, St Kitts and Nevis
+DESCRIPTION:Bonaire at Cuba
+URL:https://www.espn.com/soccer/match/_/gameId/401900614/bonaire-cuba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bonaire @ Cuba (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900611@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260928T220000Z
+DTEND:20260929T000000Z
+SUMMARY:CNL: Martinique @ Suriname (1-2)
+LOCATION:Franklin Essed Stadion\, Franklin Essed Stadion\, Suriname
+DESCRIPTION:Martinique at Suriname
+URL:https://www.espn.com/soccer/match/_/gameId/401900611/martinique-surinam
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Martinique @ Suriname (1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900612@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T000000Z
+DTEND:20260929T020000Z
+SUMMARY:CNL: Honduras @ Jamaica (1-0)
+LOCATION:Independence Park\, Sabina Park\, Jamaica
+DESCRIPTION:Honduras at Jamaica
+URL:https://www.espn.com/soccer/match/_/gameId/401900612/honduras-jamaica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Honduras @ Jamaica (1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900613@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T000000Z
+DTEND:20260929T020000Z
+SUMMARY:CNL: Grenada @ St Kitts & Nevis (0-3)
+LOCATION:SKNFA Technical Centre\, Basseterre\, St Kitts and Nevis
+DESCRIPTION:Grenada at St. Kitts and Nevis
+URL:https://www.espn.com/soccer/match/_/gameId/401900613/grenada-st-kitts-a
+ nd-nevis
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Grenada @ St Kitts & Nevis (0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900615@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T000000Z
+DTEND:20260929T020000Z
+SUMMARY:CNL: Bermuda @ St Lucia (2-5)
+LOCATION:Beausejour Stadium\, Gros Islet\, St Lucia
+DESCRIPTION:Bermuda at St. Lucia
+URL:https://www.espn.com/soccer/match/_/gameId/401900615/bermuda-st-lucia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bermuda @ St Lucia (2-5)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900610@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T020000Z
+DTEND:20260929T040000Z
+SUMMARY:CNL: El Salvador @ Guatemala (0-6)
+LOCATION:Estadio El Trébol\, Estadio Cementos Progreso\, Guatemala
+DESCRIPTION:El Salvador at Guatemala
+URL:https://www.espn.com/soccer/match/_/gameId/401900610/el-salvador-guatem
+ ala
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: El Salvador @ Guatemala (0-6)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900609@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T190000Z
+DTEND:20260929T210000Z
+SUMMARY:CNL: Turks and Caicos @ Br Virgin Isl (3-0)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:Turks and Caicos Islands at British Virgin Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900609/turks-and-caicos-i
+ slands-british-virgin-islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Turks and Caicos @ Br Virgin Isl (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900606@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T200000Z
+DTEND:20260929T220000Z
+SUMMARY:CNL: Bahamas @ US Virgin Isl (1-3)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:Bahamas at US Virgin Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900606/bahamas-us-virgin-
+ islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bahamas @ US Virgin Isl (1-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900607@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T210000Z
+DTEND:20260929T230000Z
+SUMMARY:CNL: Sint Maarten @ French Guiana (0-1)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:Sint Maarten at French Guiana
+URL:https://www.espn.com/soccer/match/_/gameId/401900607/sint-maarten-frenc
+ h-guiana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Sint Maarten @ French Guiana (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900608@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260929T230000Z
+DTEND:20260930T010000Z
+SUMMARY:CNL: Aruba @ Anguilla (2-0)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Aruba at Anguilla
+URL:https://www.espn.com/soccer/match/_/gameId/401900608/aruba-anguilla
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Aruba @ Anguilla (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900605@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20260930T020000Z
+DTEND:20260930T040000Z
+SUMMARY:CNL: St. Vincent  @ Belize (1-0)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:St. Vincent and the Grenadines at Belize
+URL:https://www.espn.com/soccer/match/_/gameId/401900605/st-vincent-and-the
+ -grenadines-belize
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St. Vincent  @ Belize (1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900597@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261001T200000Z
+DTEND:20261001T220000Z
+SUMMARY:CNL: St. Martin @ US Virgin Isl (5-0)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:St. Martin at US Virgin Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900597/st-martin-us-virgi
+ n-islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St. Martin @ US Virgin Isl (5-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900601@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261001T200000Z
+DTEND:20261001T220000Z
+SUMMARY:CNL: Montserrat @ Br Virgin Isl (2-0)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:Montserrat at British Virgin Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900601/montserrat-british
+ -virgin-islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Montserrat @ Br Virgin Isl (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900600@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261001T210000Z
+DTEND:20261001T230000Z
+SUMMARY:CNL: Guyana @ Dominica (5-1)
+LOCATION:Estadio Centroamericano de Mayagüez\, Mayagüez\, Puerto Rico
+DESCRIPTION:Guyana at Dominica
+URL:https://www.espn.com/soccer/match/_/gameId/401900600/guyana-dominica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guyana @ Dominica (5-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900595@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261001T220000Z
+DTEND:20261002T000000Z
+SUMMARY:CNL: Trin & Tob @ Curaçao (0-1)
+LOCATION:Stadion Ergilio Hato\, Willemstad\, Curaçao
+DESCRIPTION:Trinidad and Tobago at Curaçao
+URL:https://www.espn.com/soccer/match/_/gameId/401900595/trinidad-and-tobag
+ o-curacao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Trin & Tob @ Curaçao (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900599@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261001T230000Z
+DTEND:20261002T010000Z
+SUMMARY:CNL: Antigua Barbuda @ Anguilla (3-0)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Antigua and Barbuda at Anguilla
+URL:https://www.espn.com/soccer/match/_/gameId/401900599/antigua-and-barbud
+ a-anguilla
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Antigua Barbuda @ Anguilla (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900594@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T000000Z
+DTEND:20261002T020000Z
+SUMMARY:CNL: Haiti @ Dominican Rep (4-1)
+LOCATION:Stadio Olímpico Félix Sánchez\, Santo Domingo\, Dominican Repub
+ lic
+DESCRIPTION:Haiti at Dominican Republic
+URL:https://www.espn.com/soccer/match/_/gameId/401900594/haiti-dominican-re
+ public
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Haiti @ Dominican Rep (4-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900598@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T000000Z
+DTEND:20261002T020000Z
+SUMMARY:CNL: Puerto Rico @ Cayman Isl (3-0)
+LOCATION:Estadio Centroamericano de Mayagüez\, Mayagüez\, Puerto Rico
+DESCRIPTION:Puerto Rico at Cayman Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900598/puerto-rico-cayman
+ -islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Puerto Rico @ Cayman Isl (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900596@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T020000Z
+DTEND:20261002T040000Z
+SUMMARY:CNL: Costa Rica @ Nicaragua (3-0)
+LOCATION:Estadio Nacional de Fútbol\, Estadio Nacional de Fútbol\, Nicara
+ gua
+DESCRIPTION:Costa Rica at Nicaragua
+URL:https://www.espn.com/soccer/match/_/gameId/401900596/costa-rica-nicarag
+ ua
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Costa Rica @ Nicaragua (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900593@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T190000Z
+DTEND:20261002T210000Z
+SUMMARY:CNL: Guadeloupe @ St Lucia (0-3)
+LOCATION:Wildey Turf\, BFA Technical Centre\, Barbados
+DESCRIPTION:Guadeloupe at St. Lucia
+URL:https://www.espn.com/soccer/match/_/gameId/401900593/guadeloupe-st-luci
+ a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guadeloupe @ St Lucia (0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900591@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T210000Z
+DTEND:20261002T230000Z
+SUMMARY:CNL: Cuba @ St Kitts & Nevis (3-3)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:Cuba at St. Kitts and Nevis
+URL:https://www.espn.com/soccer/match/_/gameId/401900591/cuba-st-kitts-and-
+ nevis
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cuba @ St Kitts & Nevis (3-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900603@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261002T220000Z
+DTEND:20261003T000000Z
+SUMMARY:CNL: Guatemala @ Suriname (0-0)
+LOCATION:Franklin Essed Stadion\, Franklin Essed Stadion\, Suriname
+DESCRIPTION:Guatemala at Suriname
+URL:https://www.espn.com/soccer/match/_/gameId/401900603/guatemala-suriname
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guatemala @ Suriname (0-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900590@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T000000Z
+DTEND:20261003T020000Z
+SUMMARY:CNL: Grenada @ Bonaire (3-2)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:Grenada at Bonaire
+URL:https://www.espn.com/soccer/match/_/gameId/401900590/grenada-bonaire
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Grenada @ Bonaire (3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900592@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T000000Z
+DTEND:20261003T020000Z
+SUMMARY:CNL: Bermuda @ Barbados (1-4)
+LOCATION:Wildey Turf\, BFA Technical Centre\, Barbados
+DESCRIPTION:Bermuda at Barbados
+URL:https://www.espn.com/soccer/match/_/gameId/401900592/bermuda-barbados
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bermuda @ Barbados (1-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900604@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T000000Z
+DTEND:20261003T020000Z
+SUMMARY:CNL: Honduras @ Martinique (1-2)
+LOCATION:Stade Pierre-Aliker\, Stade Pierre-Aliker\, Martinique
+DESCRIPTION:Honduras at Martinique
+URL:https://www.espn.com/soccer/match/_/gameId/401900604/honduras-martiniqu
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Honduras @ Martinique (1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900602@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T020000Z
+DTEND:20261003T040000Z
+SUMMARY:CNL: Jamaica @ El Salvador (2-0)
+LOCATION:Estadio Cuscatlán\, San Salvador\, El Salvador
+DESCRIPTION:Jamaica at El Salvador
+URL:https://www.espn.com/soccer/match/_/gameId/401900602/jamaica-el-salvado
+ r
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Jamaica @ El Salvador (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900588@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T210000Z
+DTEND:20261003T230000Z
+SUMMARY:CNL: St. Vincent  @ Sint Maarten (4-2)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:St. Vincent and the Grenadines at Sint Maarten
+URL:https://www.espn.com/soccer/match/_/gameId/401900588/st-vincent-and-the
+ -grenadines-sint-maarten
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St. Vincent  @ Sint Maarten (4-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900589@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T020000Z
+DTEND:20261004T040000Z
+SUMMARY:CNL: French Guiana @ Belize (2-0)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:French Guiana at Belize
+URL:https://www.espn.com/soccer/match/_/gameId/401900589/french-guiana-beli
+ ze
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: French Guiana @ Belize (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900584@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T190000Z
+DTEND:20261004T210000Z
+SUMMARY:CNL: Dominica @ Guyana (1-8)
+LOCATION:Estadio Centroamericano de Mayagüez\, Mayagüez\, Puerto Rico
+DESCRIPTION:Dominica at Guyana
+URL:https://www.espn.com/soccer/match/_/gameId/401900584/dominica-guyana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Dominica @ Guyana (1-8)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900585@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T200000Z
+DTEND:20261004T220000Z
+SUMMARY:CNL: US Virgin Isl @ Bahamas (3-2)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:US Virgin Islands at Bahamas
+URL:https://www.espn.com/soccer/match/_/gameId/401900585/us-virgin-islands-
+ bahamas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: US Virgin Isl @ Bahamas (3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900587@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T200000Z
+DTEND:20261004T220000Z
+SUMMARY:CNL: Br Virgin Isl @ Turks and Caicos (0-3)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:British Virgin Islands at Turks and Caicos Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401900587/british-virgin-isl
+ ands-turks-and-caicos-islands
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Br Virgin Isl @ Turks and Caicos (0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900574@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T220000Z
+DTEND:20261005T000000Z
+SUMMARY:CNL: Curaçao @ Trin & Tob (1-1)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:Curaçao at Trinidad and Tobago
+URL:https://www.espn.com/soccer/match/_/gameId/401900574/curacao-trinidad-a
+ nd-tobago
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Curaçao @ Trin & Tob (1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900583@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T220000Z
+DTEND:20261005T000000Z
+SUMMARY:CNL: Cayman Isl @ Puerto Rico (0-1)
+LOCATION:Estadio Centroamericano de Mayagüez\, Mayagüez\, Puerto Rico
+DESCRIPTION:Cayman Islands at Puerto Rico
+URL:https://www.espn.com/soccer/match/_/gameId/401900583/cayman-islands-pue
+ rto-rico
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cayman Isl @ Puerto Rico (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900586@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T230000Z
+DTEND:20261005T010000Z
+SUMMARY:CNL: Anguilla @ Aruba (2-3)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Anguilla at Aruba
+URL:https://www.espn.com/soccer/match/_/gameId/401900586/anguilla-aruba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Anguilla @ Aruba (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900575@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261005T000000Z
+DTEND:20261005T020000Z
+SUMMARY:CNL: Haiti @ Costa Rica (0-2)
+LOCATION:Estadio Ricardo Saprissa\, Estadio Nacional de Costa Rica\, Costa 
+ Rica
+DESCRIPTION:Haiti at Costa Rica
+URL:https://www.espn.com/soccer/match/_/gameId/401900575/haiti-costa-rica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Haiti @ Costa Rica (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900573@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261005T020000Z
+DTEND:20261005T040000Z
+SUMMARY:CNL: Dominican Rep @ Nicaragua (2-1)
+LOCATION:Estadio Nacional de Fútbol\, Estadio Nacional de Fútbol\, Nicara
+ gua
+DESCRIPTION:Dominican Republic at Nicaragua
+URL:https://www.espn.com/soccer/match/_/gameId/401900573/dominican-republic
+ -nicaragua
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Dominican Rep @ Nicaragua (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900579@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261005T190000Z
+DTEND:20261005T210000Z
+SUMMARY:CNL: St Lucia @ Guadeloupe (1-0)
+LOCATION:Wildey Turf\, BFA Technical Centre\, Barbados
+DESCRIPTION:St. Lucia at Guadeloupe
+URL:https://www.espn.com/soccer/match/_/gameId/401900579/st-lucia-guadeloup
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Lucia @ Guadeloupe (1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900577@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261005T210000Z
+DTEND:20261005T230000Z
+SUMMARY:CNL: St Kitts & Nevis @ Cuba (2-2)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:St. Kitts and Nevis at Cuba
+URL:https://www.espn.com/soccer/match/_/gameId/401900577/st-kitts-and-nevis
+ -cuba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Kitts & Nevis @ Cuba (2-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900580@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261005T220000Z
+DTEND:20261006T000000Z
+SUMMARY:CNL: El Salvador @ Martinique (1-1)
+LOCATION:Stade Pierre-Aliker\, Stade Pierre-Aliker\, Martinique
+DESCRIPTION:El Salvador at Martinique
+URL:https://www.espn.com/soccer/match/_/gameId/401900580/el-salvador-martin
+ ique
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: El Salvador @ Martinique (1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900576@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T000000Z
+DTEND:20261006T020000Z
+SUMMARY:CNL: Bonaire @ Grenada (4-1)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:Bonaire at Grenada
+URL:https://www.espn.com/soccer/match/_/gameId/401900576/bonaire-grenada
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bonaire @ Grenada (4-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900578@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T000000Z
+DTEND:20261006T020000Z
+SUMMARY:CNL: Barbados @ Bermuda (2-1)
+LOCATION:Wildey Turf\, BFA Technical Centre\, Barbados
+DESCRIPTION:Barbados at Bermuda
+URL:https://www.espn.com/soccer/match/_/gameId/401900578/barbados-bermuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Barbados @ Bermuda (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900581@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T000000Z
+DTEND:20261006T020000Z
+SUMMARY:CNL: Suriname @ Guatemala (0-1)
+LOCATION:Estadio El Trébol\, Estadio Cementos Progreso\, Guatemala
+DESCRIPTION:Suriname at Guatemala
+URL:https://www.espn.com/soccer/match/_/gameId/401900581/suriname-guatemala
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Suriname @ Guatemala (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900582@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T020000Z
+DTEND:20261006T040000Z
+SUMMARY:CNL: Jamaica @ Honduras (1-1)
+LOCATION:Estadio José de la Paz Herrera Uclés\, Estadio Nacional Chelato 
+ Uclés\, Honduras
+DESCRIPTION:Jamaica at Honduras
+URL:https://www.espn.com/soccer/match/_/gameId/401900582/jamaica-honduras
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Jamaica @ Honduras (1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900570@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T200000Z
+DTEND:20261006T220000Z
+SUMMARY:CNL: Bahamas @ St. Martin (0-6)
+LOCATION:Bethlehem Soccer Stadium\, Christiansted\, US Virgin Islands
+DESCRIPTION:Bahamas at St. Martin
+URL:https://www.espn.com/soccer/match/_/gameId/401900570/bahamas-st-martin
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bahamas @ St. Martin (0-6)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900572@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T200000Z
+DTEND:20261006T220000Z
+SUMMARY:CNL: Turks and Caicos @ Montserrat (1-4)
+LOCATION:TCIFA National Stadium\, Providenciales\, Turks and Caicos Islands
+DESCRIPTION:Turks and Caicos Islands at Montserrat
+URL:https://www.espn.com/soccer/match/_/gameId/401900572/turks-and-caicos-i
+ slands-montserrat
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Turks and Caicos @ Montserrat (1-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900568@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T210000Z
+DTEND:20261006T230000Z
+SUMMARY:CNL: Sint Maarten @ St. Vincent  (0-4)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:Sint Maarten at St. Vincent and the Grenadines
+URL:https://www.espn.com/soccer/match/_/gameId/401900568/sint-maarten-st-vi
+ ncent-and-the-grenadines
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Sint Maarten @ St. Vincent  (0-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900571@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261006T230000Z
+DTEND:20261007T010000Z
+SUMMARY:CNL: Aruba @ Antigua Barbuda (2-3)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:Aruba at Antigua and Barbuda
+URL:https://www.espn.com/soccer/match/_/gameId/401900571/aruba-antigua-and-
+ barbuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Aruba @ Antigua Barbuda (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900569@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261007T020000Z
+DTEND:20261007T040000Z
+SUMMARY:CNL: Belize @ French Guiana (0-1)
+LOCATION:FFB Stadium\, FFB Stadium\, Belize
+DESCRIPTION:Belize at French Guiana
+URL:https://www.espn.com/soccer/match/_/gameId/401900569/belize-french-guia
+ na
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Belize @ French Guiana (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929777@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T190000Z
+DTEND:20261112T210000Z
+SUMMARY:CNL: Cuba @ Bonaire (7-1)
+LOCATION:Estadio La Polar\, Havana\, Cuba
+DESCRIPTION:Cuba at Bonaire
+URL:https://www.espn.com/soccer/match/_/gameId/401929777/cuba-bonaire
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cuba @ Bonaire (7-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929778@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T190000Z
+DTEND:20261112T210000Z
+SUMMARY:CNL: Guadeloupe @ Barbados (3-0)
+LOCATION:Stade Roger Zami\, Stade Roger Zami\, Guadeloupe
+DESCRIPTION:Guadeloupe at Barbados
+URL:https://www.espn.com/soccer/match/_/gameId/401929778/guadeloupe-barbado
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guadeloupe @ Barbados (3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929797@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T190000Z
+DTEND:20261112T210000Z
+SUMMARY:CNL: Guyana @ Cayman Isl (6-0)
+LOCATION:Leonora National Track and Field Facility\, Leonora\, Guyana
+DESCRIPTION:Guyana at Cayman Islands
+URL:https://www.espn.com/soccer/match/_/gameId/401929797/guyana-cayman-isla
+ nds
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guyana @ Cayman Isl (6-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929779@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T220000Z
+DTEND:20261113T000000Z
+SUMMARY:CNL: Martinique @ Aruba (0-0)
+LOCATION:Guillermo Prospero Trinidad Stadium\, Oranjestad\, Aruba
+DESCRIPTION:1st Leg\nMartinique at Aruba
+URL:https://www.espn.com/soccer/match/_/gameId/401929779/martinique-aruba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Martinique @ Aruba (0-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929796@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T230000Z
+DTEND:20261113T010000Z
+SUMMARY:CNL: Trin & Tob @ Antigua Barbuda (3-2)
+LOCATION:Sir Vivian Richards Stadium\, North Sound\, Antigua and Barbuda
+DESCRIPTION:1st Leg\nTrinidad and Tobago at Antigua and Barbuda
+URL:https://www.espn.com/soccer/match/_/gameId/401929796/trinidad-and-tobag
+ o-antigua-and-barbuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Trin & Tob @ Antigua Barbuda (3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929776@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261113T003000Z
+DTEND:20261113T023000Z
+SUMMARY:CNL: Panama @ Curaçao (0-0)
+LOCATION:Stadion Ergilio Hato\, Willemstad\, Curaçao
+DESCRIPTION:1st Leg\nPanama at Curaçao
+URL:https://www.espn.com/soccer/match/_/gameId/401929776/panama-curacao
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Panama @ Curaçao (0-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929713@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261113T190000Z
+DTEND:20261113T210000Z
+SUMMARY:CNL: St Kitts & Nevis @ Grenada (2-3)
+LOCATION:Estadio La Polar\, Havana\, Cuba
+DESCRIPTION:St. Kitts and Nevis at Grenada
+URL:https://www.espn.com/soccer/match/_/gameId/401929713/st-kitts-and-nevis
+ -grenada
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Kitts & Nevis @ Grenada (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929714@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261113T190000Z
+DTEND:20261113T210000Z
+SUMMARY:CNL: St Lucia @ Bermuda (2-1)
+LOCATION:Stade Roger Zami\, Stade Roger Zami\, Guadeloupe
+DESCRIPTION:St. Lucia at Bermuda
+URL:https://www.espn.com/soccer/match/_/gameId/401929714/st-lucia-bermuda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: St Lucia @ Bermuda (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929795@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261113T190000Z
+DTEND:20261113T210000Z
+SUMMARY:CNL: Dominica @ Puerto Rico (2-4)
+LOCATION:Leonora National Track and Field Facility\, Leonora\, Guyana
+DESCRIPTION:Dominica at Puerto Rico
+URL:https://www.espn.com/soccer/match/_/gameId/401929795/dominica-puerto-ri
+ co
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Dominica @ Puerto Rico (2-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929712@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261113T230000Z
+DTEND:20261114T010000Z
+SUMMARY:CNL: El Salvador @ St. Martin (2-0)
+LOCATION:SKNFA Technical Centre\, Basseterre\, St Kitts and Nevis
+DESCRIPTION:1st Leg\nEl Salvador at St. Martin\nTV: FS2
+URL:https://www.espn.com/soccer/match/_/gameId/401929712/el-salvador-st-mar
+ tin
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: El Salvador @ St. Martin (2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929775@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T000000Z
+DTEND:20261114T020000Z
+SUMMARY:CNL: Nicaragua @ Montserrat (2-1)
+LOCATION:Estadio Cibao\, Santiago\, Dominican Republic
+DESCRIPTION:1st Leg\nNicaragua at Montserrat
+URL:https://www.espn.com/soccer/match/_/gameId/401929775/nicaragua-montserr
+ at
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Nicaragua @ Montserrat (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929711@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T020000Z
+DTEND:20261114T040000Z
+SUMMARY:CNL: Canada @ Guatemala (3-2)
+LOCATION:Estadio El Trébol\, Estadio Cementos Progreso\, Guatemala
+DESCRIPTION:1st Leg\nCanada at Guatemala\nTV: FS2
+URL:https://www.espn.com/soccer/match/_/gameId/401929711/canada-guatemala
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Canada @ Guatemala (3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929774@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T190000Z
+DTEND:20261114T210000Z
+SUMMARY:CNL: French Guiana @ Sint Maarten (5-1)
+LOCATION:Arnos Vale Stadium\, Arnos Vale Stadium
+DESCRIPTION:French Guiana at Sint Maarten
+URL:https://www.espn.com/soccer/match/_/gameId/401929774/french-guiana-sint
+ -maarten
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: French Guiana @ Sint Maarten (5-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929710@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T213000Z
+DTEND:20261114T233000Z
+SUMMARY:CNL: USA @ Haiti (6-0)
+LOCATION:Nu Stadium\, Miami\, Florida\, USA
+DESCRIPTION:1st Leg\nUnited States at Haiti\nTV: TBS\, truTV\, Universo\, H
+ BO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401929710/united-states-hait
+ i
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: USA @ Haiti (6-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929773@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T000000Z
+DTEND:20261115T020000Z
+SUMMARY:CNL: Belize @ St. Vincent  (0-1)
+LOCATION:Arnos Vale Stadium\, Arnos Vale Stadium
+DESCRIPTION:Belize at St. Vincent and the Grenadines
+URL:https://www.espn.com/soccer/match/_/gameId/401929773/belize-st-vincent-
+ and-the-grenadines
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Belize @ St. Vincent  (0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929772@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T010000Z
+DTEND:20261115T030000Z
+SUMMARY:CNL: Mexico @ Jamaica (2-3)
+LOCATION:Independence Park\, Sabina Park\, Jamaica
+DESCRIPTION:1st Leg\nMexico at Jamaica
+URL:https://www.espn.com/soccer/match/_/gameId/401929772/mexico-jamaica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Mexico @ Jamaica (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929709@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T230000Z
+DTEND:20261116T010000Z
+SUMMARY:CNL: Curaçao @ Panama (0-2)
+LOCATION:Estadio Rommel Fernández Gutiérrez\, Panama City\, Panama
+DESCRIPTION:2nd Leg - Panama win 2-0 on aggregate\nCuraçao at Panama\nTV: 
+ FS2
+URL:https://www.espn.com/soccer/match/_/gameId/401929709/curacao-panama
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Curaçao @ Panama (0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929707@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261116T190000Z
+DTEND:20261116T210000Z
+SUMMARY:CNL: Grenada @ Cuba (0-9)
+LOCATION:Estadio La Polar\, Havana\, Cuba
+DESCRIPTION:Grenada at Cuba
+URL:https://www.espn.com/soccer/match/_/gameId/401929707/grenada-cuba
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Grenada @ Cuba (0-9)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929708@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261116T190000Z
+DTEND:20261116T210000Z
+SUMMARY:CNL: Puerto Rico @ Guyana (2-4)
+LOCATION:Leonora National Track and Field Facility\, Leonora\, Guyana
+DESCRIPTION:Puerto Rico at Guyana
+URL:https://www.espn.com/soccer/match/_/gameId/401929708/puerto-rico-guyana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Puerto Rico @ Guyana (2-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929771@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261116T190000Z
+DTEND:20261116T210000Z
+SUMMARY:CNL: Bermuda @ Guadeloupe (1-4)
+LOCATION:Stade Roger Zami\, Stade Roger Zami\, Guadeloupe
+DESCRIPTION:Bermuda at Guadeloupe
+URL:https://www.espn.com/soccer/match/_/gameId/401929771/bermuda-guadeloupe
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bermuda @ Guadeloupe (1-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929705@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T000000Z
+DTEND:20261117T020000Z
+SUMMARY:CNL: Antigua Barbuda @ Trin & Tob (1-1)
+LOCATION:Hasely Crawford Stadium\, Port of Spain\, Trinidad and Tobago
+DESCRIPTION:2nd Leg - Trinidad and Tobago win 4-3 on aggregate\nAntigua and
+  Barbuda at Trinidad and Tobago\nTV: FS2
+URL:https://www.espn.com/soccer/match/_/gameId/401929705/antigua-and-barbud
+ a-trinidad-and-tobago
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Antigua Barbuda @ Trin & Tob (1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929706@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T000000Z
+DTEND:20261117T020000Z
+SUMMARY:CNL: Aruba @ Martinique (1-1)
+LOCATION:Stade Pierre-Aliker\, Stade Pierre-Aliker\, Martinique
+DESCRIPTION:2nd Leg - Tied on aggregate - ARU win on away goals\nAruba at M
+ artinique
+URL:https://www.espn.com/soccer/match/_/gameId/401929706/aruba-martinique
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Aruba @ Martinique (1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929770@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T010000Z
+DTEND:20261117T030000Z
+SUMMARY:CNL: Guatemala @ Canada (1-4)
+LOCATION:BMO Field\, Toronto\, Canada
+DESCRIPTION:2nd Leg - Canada win 7-3 on aggregate\nGuatemala at Canada\nTV:
+  FS1
+URL:https://www.espn.com/soccer/match/_/gameId/401929770/guatemala-canada
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Guatemala @ Canada (1-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929704@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T190000Z
+DTEND:20261117T210000Z
+SUMMARY:CNL: Sint Maarten @ Belize (2-1)
+LOCATION:Arnos Vale Stadium\, Arnos Vale Stadium
+DESCRIPTION:Sint Maarten at Belize
+URL:https://www.espn.com/soccer/match/_/gameId/401929704/sint-maarten-beliz
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Sint Maarten @ Belize (2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929767@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T190000Z
+DTEND:20261117T210000Z
+SUMMARY:CNL: Bonaire @ St Kitts & Nevis (2-3)
+LOCATION:Estadio La Polar\, Havana\, Cuba
+DESCRIPTION:Bonaire at St. Kitts and Nevis
+URL:https://www.espn.com/soccer/match/_/gameId/401929767/bonaire-st-kitts-a
+ nd-nevis
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Bonaire @ St Kitts & Nevis (2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929769@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T190000Z
+DTEND:20261117T210000Z
+SUMMARY:CNL: Cayman Isl @ Dominica (0-5)
+LOCATION:Leonora National Track and Field Facility\, Leonora\, Guyana
+DESCRIPTION:Cayman Islands at Dominica
+URL:https://www.espn.com/soccer/match/_/gameId/401929769/cayman-islands-dom
+ inica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Cayman Isl @ Dominica (0-5)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935565@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20270325T230000Z
+DTEND:20270326T010000Z
+SUMMARY:CNL: Panama @ Canada
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:Panama at Canada
+URL:https://www.espn.com/soccer/match/_/gameId/401935565/panama-canada
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Panama @ Canada
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935599@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:CNL: St. Vincent  @ St Lucia
+DESCRIPTION:St. Vincent and the Grenadines at St. Lucia\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401935599/st-vincent-and-the
+ -grenadines-st-lucia
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935600@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:CNL: Cuba @ Guyana
+DESCRIPTION:Cuba at Guyana\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401935600/cuba-guyana
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935564@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20270326T021500Z
+DTEND:20270326T041500Z
+SUMMARY:CNL: Mexico @ USA
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:Mexico at United States
+URL:https://www.espn.com/soccer/match/_/gameId/401935564/mexico-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: Mexico @ USA
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935595@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20270328T211500Z
+DTEND:20270328T231500Z
+SUMMARY:CNL: TBD Away @ TBD Home
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:TBD Away at TBD Home
+URL:https://www.espn.com/soccer/match/_/gameId/401935595/tbd-away-tbd-home
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: TBD Away @ TBD Home
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935594@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART:20270329T003000Z
+DTEND:20270329T023000Z
+SUMMARY:CNL: TBD Away @ TBD Home
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:TBD Away at TBD Home
+URL:https://www.espn.com/soccer/match/_/gameId/401935594/tbd-away-tbd-home
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CNL: TBD Away @ TBD Home
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935601@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+TRANSP:TRANSPARENT
+SUMMARY:CNL: Aruba @ Montserrat
+DESCRIPTION:Aruba at Montserrat\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401935601/aruba-montserrat
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935602@concacaf-nations-league
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+TRANSP:TRANSPARENT
+SUMMARY:CNL: Antigua Barbuda @ St. Martin
+DESCRIPTION:Antigua and Barbuda at St. Martin\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401935602/antigua-and-barbud
+ a-st-martin
+END:VEVENT
+END:VCALENDAR

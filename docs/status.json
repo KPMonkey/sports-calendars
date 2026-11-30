@@ -1,0 +1,73 @@
+{
+  "updated": "2026-11-30T16:20:10+00:00",
+  "feeds": {
+    "miami-dolphins": {
+      "ok": true,
+      "events": 17
+    },
+    "nfl-primetime": {
+      "ok": true,
+      "events": 55
+    },
+    "nfl-playoffs": {
+      "ok": true,
+      "events": 13
+    },
+    "purdue-football": {
+      "ok": true,
+      "events": 12
+    },
+    "purdue-mens-basketball": {
+      "ok": true,
+      "events": 32
+    },
+    "purdue-volleyball": {
+      "ok": true,
+      "events": 30
+    },
+    "purdue-womens-soccer": {
+      "ok": true,
+      "events": 35
+    },
+    "purdue-womens-basketball": {
+      "ok": true,
+      "events": 30
+    },
+    "usmnt": {
+      "ok": true,
+      "events": 27
+    },
+    "uswnt": {
+      "ok": true,
+      "events": 30
+    },
+    "concacaf-nations-league": {
+      "ok": true,
+      "events": 108
+    },
+    "womens-world-cup-2027": {
+      "ok": true,
+      "events": 0
+    },
+    "nascar-cup": {
+      "ok": true,
+      "events": 80
+    },
+    "nascar-oreilly": {
+      "ok": true,
+      "events": 66
+    },
+    "nascar-truck": {
+      "ok": true,
+      "events": 50
+    },
+    "indycar": {
+      "ok": true,
+      "events": 36
+    },
+    "f1": {
+      "ok": true,
+      "events": 125
+    }
+  }
+}

@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Football
+X-WR-CALDESC:Purdue Football
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401858435@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20260904T230000Z
+DTEND:20260905T023000Z
+SUMMARY:Purdue FB vs Indiana St (W 44-19)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Indiana State Sycamores at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858435/indiana-s
+ t-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Indiana St (W 44-19)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858224@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20260912T160000Z
+DTEND:20260912T193000Z
+SUMMARY:Purdue FB vs Wake Forest (L 36-38)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Wake Forest Demon Deacons at Purdue Boilermakers\nTV: FS1
+URL:https://www.espn.com/college-football/game/_/gameId/401858224/wake-fore
+ st-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Wake Forest (L 36-38)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858458@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20260920T030000Z
+DTEND:20260920T063000Z
+SUMMARY:Purdue FB @ UCLA (L 38-52)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:Purdue Boilermakers at UCLA Bruins\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858458/purdue-uc
+ la
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB @ UCLA (L 38-52)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858467@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T180000Z
+DTEND:20260926T213000Z
+SUMMARY:Purdue FB vs Notre Dame (L 10-49)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Notre Dame Fighting Irish at Purdue Boilermakers\nTV: Peacock
+URL:https://www.espn.com/college-football/game/_/gameId/401858467/notre-dam
+ e-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Notre Dame (L 10-49)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858472@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T201500Z
+DTEND:20261003T234500Z
+SUMMARY:Purdue FB @ Illinois (W 24-17)
+LOCATION:Gies Memorial Stadium\, Champaign\, IL
+DESCRIPTION:Purdue Boilermakers at Illinois Fighting Illini\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858472/purdue-il
+ linois
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB @ Illinois (W 24-17)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858486@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261011T000000Z
+DTEND:20261011T033000Z
+SUMMARY:Purdue FB vs Minnesota (W 41-13)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Minnesota Golden Gophers at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858486/minnesota
+ -purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Minnesota (W 41-13)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858493@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261017T000000Z
+DTEND:20261017T033000Z
+SUMMARY:Purdue FB vs Washington (L 26-38)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Washington Huskies at Purdue Boilermakers\nTV: Fox
+URL:https://www.espn.com/college-football/game/_/gameId/401858493/washingto
+ n-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Washington (L 26-38)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858506@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261031T201500Z
+DTEND:20261031T234500Z
+SUMMARY:Purdue FB @ Penn State (L 17-31)
+LOCATION:Beaver Stadium\, University Park\, PA
+DESCRIPTION:Purdue Boilermakers at Penn State Nittany Lions\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858506/purdue-pe
+ nn-state
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB @ Penn State (L 17-31)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858515@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261107T173000Z
+DTEND:20261107T210000Z
+SUMMARY:Purdue FB vs Maryland (L 29-34)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Maryland Terrapins at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/college-football/game/_/gameId/401858515/maryland-
+ purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Maryland (L 29-34)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858519@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T003000Z
+DTEND:20261115T040000Z
+SUMMARY:Purdue FB @ Iowa (L 7-28)
+LOCATION:Kinnick Stadium\, Iowa City\, IA
+DESCRIPTION:Purdue Boilermakers at Iowa Hawkeyes\nTV: NBC
+URL:https://www.espn.com/college-football/game/_/gameId/401858519/purdue-io
+ wa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB @ Iowa (L 7-28)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858533@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:Purdue FB vs Wisconsin (L 10-42)
+LOCATION:Ross-Ade Stadium\, West Lafayette\, IN
+DESCRIPTION:Wisconsin Badgers at Purdue Boilermakers\nTV: NBC
+URL:https://www.espn.com/college-football/game/_/gameId/401858533/wisconsin
+ -purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB vs Wisconsin (L 10-42)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401858538@purdue-football
+DTSTAMP:20261130T162010Z
+DTSTART:20261129T000000Z
+DTEND:20261129T033000Z
+SUMMARY:Purdue FB @ Indiana (L 14-41)
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
+DESCRIPTION:Purdue Boilermakers at Indiana Hoosiers\nTV: FS1\, ERADM
+URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
+ diana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue FB @ Indiana (L 14-41)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

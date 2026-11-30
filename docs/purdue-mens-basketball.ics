@@ -1,0 +1,524 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Men's Basketball
+X-WR-CALDESC:Purdue Men's Basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401921704@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261103T003000Z
+DTEND:20261103T023000Z
+SUMMARY:Purdue MBB vs Gonzaga (L 72-78)
+LOCATION:T-Mobile Arena\, Las Vegas\, NV
+DESCRIPTION:Hall of Fame Series - Las Vegas\nPurdue Boilermakers at Gonzaga
+  Bulldogs\nTV: TNT
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921704/pu
+ rdue-gonzaga
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Gonzaga (L 72-78)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926131@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261106T233000Z
+DTEND:20261107T013000Z
+SUMMARY:Purdue MBB vs Valparaiso (L 80-83)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Valparaiso Beacons at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926131/va
+ lparaiso-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Valparaiso (L 80-83)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926132@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261110T013000Z
+DTEND:20261110T033000Z
+SUMMARY:Purdue MBB vs Illinois St (W 76-59)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Illinois State Redbirds at Purdue Boilermakers\nTV: FS1
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926132/il
+ linois-st-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Illinois St (W 76-59)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926133@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T000000Z
+DTEND:20261114T020000Z
+SUMMARY:Purdue MBB vs Ohio (W 80-62)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Ohio Bobcats at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926133/oh
+ io-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Ohio (W 80-62)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401920706@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261117T233000Z
+DTEND:20261118T013000Z
+SUMMARY:Purdue MBB vs Lipscomb (W 95-78)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Lipscomb Bisons at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920706/li
+ pscomb-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Lipscomb (W 95-78)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926134@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261121T000000Z
+DTEND:20261121T020000Z
+SUMMARY:Purdue MBB vs Oakland (W 95-49)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Oakland Golden Grizzlies at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401926134/oa
+ kland-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Oakland (W 95-49)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909505@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261124T230000Z
+DTEND:20261125T010000Z
+SUMMARY:Purdue MBB vs DePaul (L 56-65)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:Fort Myers Tip-Off - Beach Division\nDePaul Blue Demons at Purd
+ ue Boilermakers\nTV: FS1
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909505/de
+ paul-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs DePaul (L 56-65)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401906807@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261126T170000Z
+DTEND:20261126T190000Z
+SUMMARY:Purdue MBB vs Oklahoma (L 63-70)
+LOCATION:Suncoast Credit Union Arena\, Fort Myers\, FL
+DESCRIPTION:Fort Myers Tip-Off - Beach Division\nOklahoma Sooners at Purdue
+  Boilermakers\nTV: Fox
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906807/ok
+ lahoma-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Oklahoma (L 63-70)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921874@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261202T000000Z
+DTEND:20261202T020000Z
+SUMMARY:Purdue MBB vs Iowa (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Iowa Hawkeyes at Purdue Boilermakers\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921874/io
+ wa-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Iowa (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909777@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Purdue MBB @ Iowa State (ESPN)
+LOCATION:Hilton Coliseum\, Ames\, IA
+DESCRIPTION:Purdue Boilermakers at Iowa State Cyclones\nTV: ESPN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909777/pu
+ rdue-iowa-state
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Iowa State (ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921885@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261209T020000Z
+DTEND:20261209T040000Z
+SUMMARY:Purdue MBB @ Wisconsin (Peacock)
+LOCATION:Kohl Center\, Madison\, WI
+DESCRIPTION:Purdue Boilermakers at Wisconsin Badgers\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921885/pu
+ rdue-wisconsin
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Wisconsin (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401906856@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Purdue MBB vs Tennessee (Fox)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Tennessee Volunteers at Purdue Boilermakers\nTV: Fox
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401906856/te
+ nnessee-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Tennessee (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909768@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261219T223000Z
+DTEND:20261220T003000Z
+SUMMARY:Purdue MBB vs Colorado (FS1)
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:Indy Classic\nColorado Buffaloes at Purdue Boilermakers\nTV: FS
+ 1
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401909768/co
+ lorado-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Colorado (FS1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401920347@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261221T230000Z
+DTEND:20261222T010000Z
+SUMMARY:Purdue MBB vs CA Baptist (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:California Baptist Lancers at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401920347/ca
+ -baptist-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs CA Baptist (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921892@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261230T230000Z
+DTEND:20261231T010000Z
+SUMMARY:Purdue MBB vs USC (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:USC Trojans at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921892/us
+ c-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs USC (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921898@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:Purdue MBB vs Rutgers (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Rutgers Scarlet Knights at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921898/ru
+ tgers-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Rutgers (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921900@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:Purdue MBB @ Illinois (Peacock)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:Purdue Boilermakers at Illinois Fighting Illini\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921900/pu
+ rdue-illinois
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Illinois (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921907@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+SUMMARY:Purdue MBB @ Michigan (Fox)
+LOCATION:Crisler Center\, Ann Arbor\, MI
+DESCRIPTION:Purdue Boilermakers at Michigan Wolverines\nTV: Fox
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921907/pu
+ rdue-michigan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Michigan (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921915@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:Purdue MBB vs Ohio State (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Ohio State Buckeyes at Purdue Boilermakers\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921915/oh
+ io-state-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Ohio State (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921925@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270117T190000Z
+DTEND:20270117T210000Z
+SUMMARY:Purdue MBB @ Minnesota (BTN)
+LOCATION:The Barn by Blue Cross and Blue Shield of Minnesota\, Minneapolis\
+ , MN
+DESCRIPTION:Purdue Boilermakers at Minnesota Golden Gophers\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921925/pu
+ rdue-minnesota
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Minnesota (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921930@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270120T233000Z
+DTEND:20270121T013000Z
+SUMMARY:Purdue MBB @ Penn State (BTN)
+LOCATION:Bryce Jordan Center\, University Park\, PA
+DESCRIPTION:Purdue Boilermakers at Penn State Nittany Lions\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921930/pu
+ rdue-penn-state
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Penn State (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921936@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:Purdue MBB vs Maryland (FS1)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Maryland Terrapins at Purdue Boilermakers\nTV: FS1
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921936/ma
+ ryland-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Maryland (FS1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921942@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270126T230000Z
+DTEND:20270127T010000Z
+SUMMARY:Purdue MBB vs Nebraska (Peacock)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Nebraska Cornhuskers at Purdue Boilermakers\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921942/ne
+ braska-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Nebraska (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921948@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Purdue MBB @ Michigan St (Fox)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:Purdue Boilermakers at Michigan State Spartans\nTV: Fox\nStart 
+ time TBD
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921948/pu
+ rdue-michigan-st
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921954@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270203T233000Z
+DTEND:20270204T013000Z
+SUMMARY:Purdue MBB @ Rutgers (BTN)
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:Purdue Boilermakers at Rutgers Scarlet Knights\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921954/pu
+ rdue-rutgers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Rutgers (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921958@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270206T170000Z
+DTEND:20270206T190000Z
+SUMMARY:Purdue MBB vs Northwestern (FS1)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Northwestern Wildcats at Purdue Boilermakers\nTV: FS1
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921958/no
+ rthwestern-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Northwestern (FS1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921969@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+SUMMARY:Purdue MBB vs Illinois (Fox)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Illinois Fighting Illini at Purdue Boilermakers\nTV: Fox
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921969/il
+ linois-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Illinois (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921795@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270217T000000Z
+DTEND:20270217T020000Z
+SUMMARY:Purdue MBB @ Indiana (Peacock)
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:Purdue Boilermakers at Indiana Hoosiers\nTV: Peacock
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921795/pu
+ rdue-indiana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Indiana (Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921989@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270221T180000Z
+DTEND:20270221T200000Z
+SUMMARY:Purdue MBB vs UCLA (CBS)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:UCLA Bruins at Purdue Boilermakers\nTV: CBS
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921989/uc
+ la-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs UCLA (CBS)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921995@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270225T033000Z
+DTEND:20270225T053000Z
+SUMMARY:Purdue MBB @ Oregon (BTN)
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:Purdue Boilermakers at Oregon Ducks\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921995/pu
+ rdue-oregon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Oregon (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922002@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270228T013000Z
+DTEND:20270228T033000Z
+SUMMARY:Purdue MBB @ Washington (BTN)
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:Purdue Boilermakers at Washington Huskies\nTV: BTN
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401922002/pu
+ rdue-washington
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB @ Washington (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921799@purdue-mens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+SUMMARY:Purdue MBB vs Indiana (Fox)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Indiana Hoosiers at Purdue Boilermakers\nTV: Fox
+URL:https://www.espn.com/mens-college-basketball/game/_/gameId/401921799/in
+ diana-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue MBB vs Indiana (Fox)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,501 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USWNT
+X-WR-CALDESC:USWNT
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-724696@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250405T210000Z
+DTEND:20250405T230000Z
+SUMMARY:USWNT vs Brazil (W 2-0)
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:Brazil at United States\nTV: TNT\, truTV\, Universo\, Tele\, HB
+ O Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/724696/brazil-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Brazil (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-724697@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250409T023000Z
+DTEND:20250409T043000Z
+SUMMARY:USWNT vs Brazil (L 1-2)
+LOCATION:PayPal Park\, San Jose\, California\, USA
+DESCRIPTION:Brazil at United States\nTV: TBS\, truTV\, Universo\, HBO Max\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/724697/brazil-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Brazil (L 1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-733973@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250531T213000Z
+DTEND:20250531T233000Z
+SUMMARY:USWNT vs China (W 3-0)
+LOCATION:Allianz Field\, Saint Paul\, Minnesota\, USA
+DESCRIPTION:China at United States\nTV: TBS\, Universo\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/733973/china-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs China (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735309@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250604T000000Z
+DTEND:20250604T020000Z
+SUMMARY:USWNT vs Jamaica (W 4-0)
+LOCATION:Energizer Park\, St. Louis\, Missouri\, USA
+DESCRIPTION:Jamaica at United States\nTV: TNT\, HBO Max\, Universo\, Peacoc
+ k
+URL:https://www.espn.com/soccer/match/_/gameId/735309/jamaica-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Jamaica (W 4-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-734963@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250627T010000Z
+DTEND:20250627T030000Z
+SUMMARY:USWNT vs Rep Ireland (W 4-0)
+LOCATION:Dick's Sporting Goods Park\, Commerce City\, Colorado\, USA
+DESCRIPTION:Republic of Ireland at United States\nTV: TBS\, truTV\, HBO Max
+ \, Universo\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/734963/republic-of-ireland-u
+ nited-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Rep Ireland (W 4-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-734964@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250629T190000Z
+DTEND:20250629T210000Z
+SUMMARY:USWNT vs Rep Ireland (W 4-0)
+LOCATION:TQL Stadium\, Cincinnati\, Ohio\, USA
+DESCRIPTION:Republic of Ireland at United States\nTV: TNT\, truTV\, HBO Max
+ \, Universo\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/734964/republic-of-ireland-u
+ nited-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Rep Ireland (W 4-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735091@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250702T233000Z
+DTEND:20250703T013000Z
+SUMMARY:USWNT vs Canada  (W 3-0)
+LOCATION:Audi Field\, Washington\, District of Columbia\, USA
+DESCRIPTION:Canada at United States\nTV: TNT\, truTV\, HBO Max\, Universo\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/735091/canada-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Canada  (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-754616@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251023T230000Z
+DTEND:20251024T010000Z
+SUMMARY:USWNT vs Portugal (L 1-2)
+LOCATION:Subaru Park\, Chester\, Pennsylvania\, USA
+DESCRIPTION:Portugal at United States\nTV: TNT\, truTV\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/754616/portugal-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Portugal (L 1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-754617@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251026T200000Z
+DTEND:20251026T220000Z
+SUMMARY:USWNT vs Portugal (W 3-1)
+LOCATION:Pratt & Whitney Stadium at Rentschler Field\, East Hartford\, Conn
+ ecticut\, USA
+DESCRIPTION:Portugal at United States\nTV: TNT\, truTV\, Universo\, HBO Max
+ \, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/754617/portugal-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Portugal (W 3-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-757333@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251030T000000Z
+DTEND:20251030T020000Z
+SUMMARY:USWNT vs New Zealand (W 6-0)
+LOCATION:CPKC Stadium\, Kansas City\, Missouri\, USA
+DESCRIPTION:New Zealand at United States\nTV: TNT\, truTV\, HBO Max\, Unive
+ rso\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/757333/new-zealand-united-st
+ ates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs New Zealand (W 6-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-758757@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251129T000000Z
+DTEND:20251129T020000Z
+SUMMARY:USWNT vs Italy (W 3-0)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida\, USA
+DESCRIPTION:Italy at United States\nTV: TNT\, HBO Max\, Universo\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/758757/italy-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Italy (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-758758@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251202T000000Z
+DTEND:20251202T020000Z
+SUMMARY:USWNT vs Italy (W 2-0)
+LOCATION:Chase Stadium\, Fort Lauderdale\, Florida\, USA
+DESCRIPTION:Italy at United States\nTV: TBS\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/758758/italy-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Italy (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-761391@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260124T223000Z
+DTEND:20260125T003000Z
+SUMMARY:USWNT vs Paraguay (W 6-0)
+LOCATION:Dignity Health Sports Park\, Carson\, California\, USA
+DESCRIPTION:Paraguay at United States\nTV: TNT\, truTV\, HBO Max\, Universo
+ \, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/761391/paraguay-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Paraguay (W 6-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-762548@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260128T030000Z
+DTEND:20260128T050000Z
+SUMMARY:USWNT vs Chile (W 5-0)
+LOCATION:Harder Stadium\, Santa Barbara\, USA
+DESCRIPTION:Chile at United States\nTV: TBS\, HBO Max\, Universo\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/762548/chile-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Chile (W 5-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401846987@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260301T220000Z
+DTEND:20260302T000000Z
+SUMMARY:USWNT vs Argentina (W 2-0)
+LOCATION:GEODIS Park\, Nashville\, Tennessee\, USA
+DESCRIPTION:Argentina at United States\nTV: TNT\, truTV\, HBO Max\, Univers
+ o\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401846987/argentina-united-s
+ tates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Argentina (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401846989@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260304T234500Z
+DTEND:20260305T014500Z
+SUMMARY:USWNT vs Canada  (W 1-0)
+LOCATION:ScottsMiracle-Gro Field\, Columbus\, Ohio\, USA
+DESCRIPTION:Canada at United States\nTV: TNT\, truTV\, HBO Max\, Universo\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401846989/canada-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Canada  (W 1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401846991@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260307T203000Z
+DTEND:20260307T223000Z
+SUMMARY:USWNT vs Colombia (W 1-0)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey\, USA
+DESCRIPTION:Colombia at United States\nTV: TBS\, truTV\, HBO Max\, Tele\, U
+ niverso\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401846991/colombia-united-st
+ ates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Colombia (W 1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401857906@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260411T213000Z
+DTEND:20260411T233000Z
+SUMMARY:USWNT vs Japan (W 2-1)
+LOCATION:PayPal Park\, San Jose\, California\, USA
+DESCRIPTION:Japan at United States\nTV: TNT\, truTV\, HBO Max\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401857906/japan-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Japan (W 2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401857907@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260415T020000Z
+DTEND:20260415T040000Z
+SUMMARY:USWNT vs Japan (L 0-1)
+LOCATION:Lumen Field\, Seattle\, Washington\, USA
+DESCRIPTION:Japan at United States\nTV: TNT\, truTV\, HBO Max\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401857907/japan-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Japan (L 0-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401857908@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260418T010000Z
+DTEND:20260418T030000Z
+SUMMARY:USWNT vs Japan (W 3-0)
+LOCATION:Dick's Sporting Goods Park\, Commerce City\, Colorado\, USA
+DESCRIPTION:Japan at United States\nTV: TNT\, truTV\, HBO Max\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401857908/japan-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Japan (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401870096@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260606T213000Z
+DTEND:20260606T233000Z
+SUMMARY:USWNT @ Brazil (L 1-2)
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:United States at Brazil\nTV: TNT\, HBO Max\, Tele\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401870096/united-states-braz
+ il
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT @ Brazil (L 1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401870097@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260610T003000Z
+DTEND:20260610T023000Z
+SUMMARY:USWNT @ Brazil (W 1-0)
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:United States at Brazil\nTV: TNT\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401870097/united-states-braz
+ il
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT @ Brazil (W 1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401890785@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261010T183000Z
+DTEND:20261010T203000Z
+SUMMARY:USWNT vs Spain (L 0-2)
+LOCATION:Audi Field\, Washington\, District of Columbia\, USA
+DESCRIPTION:Spain at United States\nTV: TBS\, Tele\, Universo\, HBO Max\, P
+ eacock
+URL:https://www.espn.com/soccer/match/_/gameId/401890785/spain-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Spain (L 0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401890784@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261013T230000Z
+DTEND:20261014T010000Z
+SUMMARY:USWNT vs Spain (T 2-2)
+LOCATION:Subaru Park\, Chester\, Pennsylvania\, USA
+DESCRIPTION:Spain at United States\nTV: TNT\, Universo\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401890784/spain-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Spain (T 2-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401870040@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261128T013000Z
+DTEND:20261128T033000Z
+SUMMARY:USWNT vs El Salvador (W 8-0)
+LOCATION:Texas Health Mansfield Stadium\, Mansfield\, USA
+DESCRIPTION:El Salvador at United States\nTV: Paramount+
+URL:https://www.espn.com/soccer/match/_/gameId/401870040/el-salvador-united
+ -states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs El Salvador (W 8-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401917924@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261202T013000Z
+DTEND:20261202T033000Z
+SUMMARY:USWNT vs Jamaica (Paramount+)
+LOCATION:Texas Health Mansfield Stadium\, Mansfield\, USA
+DESCRIPTION:Jamaica at United States\nTV: Paramount+
+URL:https://www.espn.com/soccer/match/_/gameId/401917924/jamaica-united-sta
+ tes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Jamaica (Paramount+)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401934658@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20270113T030000Z
+DTEND:20270113T050000Z
+SUMMARY:USWNT vs Panama (TNT / truTV / HBO Max / Universo / Peacock)
+LOCATION:Dignity Health Sports Park\, Carson\, California\, USA
+DESCRIPTION:Panama at United States\nTV: TNT\, truTV\, HBO Max\, Universo\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401934658/panama-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Panama (TNT / truTV / HBO Max / Universo / Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937556@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20270228T190000Z
+DTEND:20270228T210000Z
+SUMMARY:USWNT vs Canada
+LOCATION:Inter&Co Stadium\, Orlando\, Florida\, USA
+DESCRIPTION:Canada at United States
+URL:https://www.espn.com/soccer/match/_/gameId/401937556/canada-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Canada
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937559@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20270304T000000Z
+DTEND:20270304T020000Z
+SUMMARY:USWNT vs South Korea
+LOCATION:TQL Stadium\, Cincinnati\, Ohio\, USA
+DESCRIPTION:South Korea at United States
+URL:https://www.espn.com/soccer/match/_/gameId/401937559/south-korea-united
+ -states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs South Korea
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937552@uswnt
+DTSTAMP:20261130T162010Z
+DTSTART:20270306T203000Z
+DTEND:20270306T223000Z
+SUMMARY:USWNT vs Japan
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey\, USA
+DESCRIPTION:Japan at United States
+URL:https://www.espn.com/soccer/match/_/gameId/401937552/japan-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USWNT vs Japan
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

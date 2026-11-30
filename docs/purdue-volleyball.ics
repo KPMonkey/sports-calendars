@@ -1,0 +1,498 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Volleyball
+X-WR-CALDESC:Purdue Volleyball
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401886042@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260828T230000Z
+DTEND:20260829T010000Z
+SUMMARY:Purdue VB vs Creighton (L 2-3)
+LOCATION:Sanford Pentagon\, Sioux Falls\, South Dakota
+DESCRIPTION:Creighton Bluejays at Purdue Boilermakers\nTV: Fox
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886042
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Creighton (L 2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401883526@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260902T010000Z
+DTEND:20260902T030000Z
+SUMMARY:Purdue VB vs Texas A&M (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Allstate Big Ten/SEC Volleyball Challenge\nTexas A&M Aggies at 
+ Purdue Boilermakers\nTV: FS1
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401883526
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Texas A&M (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401883374@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260903T004500Z
+DTEND:20260903T024500Z
+SUMMARY:Purdue VB vs Georgia (W 3-2)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Allstate Big Ten/SEC Volleyball Challenge\nGeorgia Bulldogs at 
+ Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401883374
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Georgia (W 3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886043@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260906T170000Z
+DTEND:20260906T190000Z
+SUMMARY:Purdue VB vs TCU (L 0-3)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:TCU Horned Frogs at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886043
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs TCU (L 0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886044@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260909T223000Z
+DTEND:20260910T003000Z
+SUMMARY:Purdue VB vs IU Indy (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:IU Indianapolis Jaguars at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886044
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs IU Indy (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886045@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260912T153000Z
+DTEND:20260912T173000Z
+SUMMARY:Purdue VB vs Houston (W 3-0)
+LOCATION:Grand Hyatt Baha Mar\, Nassau\, Bahamas
+DESCRIPTION:Paradise Invitational\nHouston Cougars at Purdue Boilermakers\n
+ TV: ESPN+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886045
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Houston (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401907696@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260913T210000Z
+DTEND:20260913T230000Z
+SUMMARY:Purdue VB vs SMU (W 3-0)
+LOCATION:Grand Hyatt Baha Mar\, Nassau\, Bahamas
+DESCRIPTION:Paradise Invitational\nPurdue Boilermakers at SMU Mustangs\nTV:
+  ESPN2
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401907696
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs SMU (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886046@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260917T220000Z
+DTEND:20260918T000000Z
+SUMMARY:Purdue VB vs UAlbany (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:UAlbany Great Danes at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886046
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs UAlbany (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886048@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260919T170000Z
+DTEND:20260919T190000Z
+SUMMARY:Purdue VB vs UCF (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:UCF Knights at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886048
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs UCF (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885183@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260924T230000Z
+DTEND:20260925T010000Z
+SUMMARY:Purdue VB vs Maryland (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Maryland Terrapins at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885183
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Maryland (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884089@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20260927T200000Z
+DTEND:20260927T220000Z
+SUMMARY:Purdue VB vs Wisconsin (L 0-3)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Wisconsin Badgers at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401884089
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Wisconsin (L 0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885940@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261003T010000Z
+DTEND:20261003T030000Z
+SUMMARY:Purdue VB @ Oregon (L 2-3)
+LOCATION:Matthew Knight Arena\, Eugene\, Oregon
+DESCRIPTION:Purdue Boilermakers at Oregon Ducks
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885940
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Oregon (L 2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886049@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T210000Z
+DTEND:20261004T230000Z
+SUMMARY:Purdue VB @ Washington (L 0-3)
+LOCATION:Alaska Airlines Arena\, Seattle\, Washington
+DESCRIPTION:Purdue Boilermakers at Washington Huskies\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886049
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Washington (L 0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886050@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261010T003000Z
+DTEND:20261010T023000Z
+SUMMARY:Purdue VB vs USC (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:USC Trojans at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886050
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs USC (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884234@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261011T220000Z
+DTEND:20261012T000000Z
+SUMMARY:Purdue VB vs Illinois (W 3-2)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Illinois Fighting Illini at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401884234
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Illinois (W 3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884416@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261016T010000Z
+DTEND:20261016T030000Z
+SUMMARY:Purdue VB @ Iowa (W 3-0)
+LOCATION:Xtream Arena\, Coralville\, Iowa
+DESCRIPTION:Purdue Boilermakers at Iowa Hawkeyes
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401884416
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Iowa (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886051@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261017T210000Z
+DTEND:20261017T230000Z
+SUMMARY:Purdue VB @ Nebraska (L 1-3)
+LOCATION:Bob Devaney Center\, Lincoln\, Nebraska
+DESCRIPTION:Purdue Boilermakers at Nebraska Cornhuskers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886051
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Nebraska (L 1-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885627@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261023T230000Z
+DTEND:20261024T010000Z
+SUMMARY:Purdue VB vs Minnesota (W 3-2)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Minnesota Golden Gophers at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885627
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Minnesota (W 3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886052@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261025T200000Z
+DTEND:20261025T220000Z
+SUMMARY:Purdue VB vs Northwestern (W 3-0)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Northwestern Wildcats at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886052
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Northwestern (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886053@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261029T230000Z
+DTEND:20261030T010000Z
+SUMMARY:Purdue VB vs Rutgers (W 3-1)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:Rutgers Scarlet Knights at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886053
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Rutgers (W 3-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886018@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261031T163000Z
+DTEND:20261031T183000Z
+SUMMARY:Purdue VB @ Penn State (L 1-3)
+LOCATION:Rec Hall\, University Park\, Pennsylvania
+DESCRIPTION:Purdue Boilermakers at Penn State Nittany Lions\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886018
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Penn State (L 1-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885894@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261105T000000Z
+DTEND:20261105T020000Z
+SUMMARY:Purdue VB @ Ohio State (W 3-0)
+LOCATION:Covelli Center\, Columbus\, Ohio
+DESCRIPTION:Purdue Boilermakers at Ohio State Buckeyes\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885894
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Ohio State (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401886054@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261108T010000Z
+DTEND:20261108T030000Z
+SUMMARY:Purdue VB vs UCLA (W 3-1)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:UCLA Bruins at Purdue Boilermakers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401886054
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs UCLA (W 3-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885615@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261112T230000Z
+DTEND:20261113T010000Z
+SUMMARY:Purdue VB @ Michigan St (W 3-1)
+LOCATION:Breslin Center\, East Lansing\, Michigan
+DESCRIPTION:Purdue Boilermakers at Michigan State Spartans\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885615
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Michigan St (W 3-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885216@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T230000Z
+DTEND:20261115T010000Z
+SUMMARY:Purdue VB @ Michigan (W 3-1)
+LOCATION:Crisler Center\, Ann Arbor\, Michigan
+DESCRIPTION:Purdue Boilermakers at Michigan Wolverines\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401885216
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Michigan (W 3-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884395@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261118T000000Z
+DTEND:20261118T020000Z
+SUMMARY:Purdue VB @ Indiana (L 0-3)
+LOCATION:Wilkinson Hall\, Bloomington\, Indiana
+DESCRIPTION:Purdue Boilermakers at Indiana Hoosiers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401884395
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB @ Indiana (L 0-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931736@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261121T190000Z
+DTEND:20261121T210000Z
+SUMMARY:Purdue VB vs Michigan (W 3-0)
+LOCATION:Fishers Event Center\, Fishers\, Indiana
+DESCRIPTION:Big Ten Women's Volleyball Tournament - Second Round\nMichigan 
+ Wolverines at Purdue Boilermakers\nTV: B1G+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401931736
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Michigan (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931740@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261122T190000Z
+DTEND:20261122T210000Z
+SUMMARY:Purdue VB vs Oregon (W 3-0)
+LOCATION:Fishers Event Center\, Fishers\, Indiana
+DESCRIPTION:Big Ten Women's Volleyball Tournament - Quarterfinal\nPurdue Bo
+ ilermakers at Oregon Ducks
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401931740
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Oregon (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931743@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261124T230000Z
+DTEND:20261125T010000Z
+SUMMARY:Purdue VB vs Nebraska (L 1-3)
+LOCATION:Fishers Event Center\, Fishers\, Indiana
+DESCRIPTION:Big Ten Women's Volleyball Tournament - Semifinal\nPurdue Boile
+ rmakers at Nebraska Cornhuskers
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401931743
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs Nebraska (L 1-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401933327@purdue-volleyball
+DTSTAMP:20261130T162010Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Purdue VB vs American (ESPN+)
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+DESCRIPTION:NCAA Women's Volleyball Championship - First Round\nAmerican Un
+ iversity Eagles at Purdue Boilermakers\nTV: ESPN+
+URL:sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbre
+ v=womens-college-volleyball&gameId=401933327
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue VB vs American (ESPN+)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,493 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purdue Women's Basketball
+X-WR-CALDESC:Purdue Women's Basketball
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401921451@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261103T000000Z
+DTEND:20261103T020000Z
+SUMMARY:Purdue WBB vs IU Indy (W 81-73)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:IU Indianapolis Jaguars at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921451/
+ iu-indy-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs IU Indy (W 81-73)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921452@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261106T000000Z
+DTEND:20261106T020000Z
+SUMMARY:Purdue WBB vs E Michigan (W 83-73)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Eastern Michigan Eagles at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921452/
+ e-michigan-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs E Michigan (W 83-73)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921453@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261111T000000Z
+DTEND:20261111T020000Z
+SUMMARY:Purdue WBB vs SE Missouri (W 73-50)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Southeast Missouri State Redhawks at Purdue Boilermakers\nTV: B
+ 1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921453/
+ se-missouri-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs SE Missouri (W 73-50)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921454@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261115T170000Z
+DTEND:20261115T190000Z
+SUMMARY:Purdue WBB vs Samford (W 70-61)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Samford Bulldogs at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921454/
+ samford-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Samford (W 70-61)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401913709@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261119T160000Z
+DTEND:20261119T180000Z
+SUMMARY:Purdue WBB vs Florida St (L 50-63)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WBCA Showcase\nPurdue Boilermakers at Florida State Seminoles\n
+ TV: ESPNU
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401913709/
+ purdue-florida-st
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Florida St (L 50-63)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401918944@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261121T193000Z
+DTEND:20261121T213000Z
+SUMMARY:Purdue WBB vs Texas Tech (L 57-58)
+LOCATION:State Farm Field House\, Kissimmee\, FL
+DESCRIPTION:WBCA Showcase\nPurdue Boilermakers at Texas Tech Lady Raiders\n
+ TV: ESPN+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401918944/
+ purdue-texas-tech
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Texas Tech (L 57-58)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401919711@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261125T170000Z
+DTEND:20261125T190000Z
+SUMMARY:Purdue WBB vs Murray St (W 110-106)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Murray State Racers at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401919711/
+ murray-st-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Murray St (W 110-106)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921455@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261129T170000Z
+DTEND:20261129T190000Z
+SUMMARY:Purdue WBB vs UT Martin (W 85-67)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:UT Martin Skyhawks at Purdue Boilermakers\nTV: B1G+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921455/
+ ut-martin-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs UT Martin (W 85-67)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921852@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Purdue WBB vs Minnesota (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Minnesota Golden Gophers at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921852/
+ minnesota-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Minnesota (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921456@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261210T160000Z
+DTEND:20261210T180000Z
+SUMMARY:Purdue WBB vs C Michigan
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Central Michigan Chippewas at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921456/
+ c-michigan-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs C Michigan
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921457@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:Purdue WBB vs E Illinois
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Eastern Illinois Panthers at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921457/
+ e-illinois-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs E Illinois
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921076@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Purdue WBB @ Dayton (ESPN+)
+LOCATION:UD Arena\, Dayton\, OH
+DESCRIPTION:Purdue Boilermakers at Dayton Flyers\nTV: ESPN+
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921076/
+ purdue-dayton
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Dayton (ESPN+)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921458@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261222T170000Z
+DTEND:20261222T190000Z
+SUMMARY:Purdue WBB vs W Michigan
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Western Michigan Broncos at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921458/
+ w-michigan-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs W Michigan
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401921859@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20261229T230000Z
+DTEND:20261230T010000Z
+SUMMARY:Purdue WBB @ Penn State
+LOCATION:Rec Hall\, University Park\, PA
+DESCRIPTION:Purdue Boilermakers at Penn State Lady Lions
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401921859/
+ purdue-penn-state
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Penn State
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922067@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270101T170000Z
+DTEND:20270101T190000Z
+SUMMARY:Purdue WBB vs Michigan (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Michigan Wolverines at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922067/
+ michigan-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Michigan (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922079@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Purdue WBB vs UCLA
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:UCLA Bruins at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922079/
+ ucla-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs UCLA
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922091@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+SUMMARY:Purdue WBB @ Illinois (BTN)
+LOCATION:State Farm Center\, Champaign\, IL
+DESCRIPTION:Purdue Boilermakers at Illinois Fighting Illini\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922091/
+ purdue-illinois
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Illinois (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922101@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Purdue WBB vs Wisconsin (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Wisconsin Badgers at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922101/
+ wisconsin-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Wisconsin (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922109@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270117T220000Z
+DTEND:20270118T000000Z
+SUMMARY:Purdue WBB @ Washington
+LOCATION:Alaska Airlines Arena\, Seattle\, WA
+DESCRIPTION:Purdue Boilermakers at Washington Huskies
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922109/
+ purdue-washington
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Washington
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922114@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270121T030000Z
+DTEND:20270121T050000Z
+SUMMARY:Purdue WBB @ Oregon
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+DESCRIPTION:Purdue Boilermakers at Oregon Ducks
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922114/
+ purdue-oregon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Oregon
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922126@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:Purdue WBB vs USC
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:USC Trojans at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922126/
+ usc-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs USC
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922140@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270131T190000Z
+DTEND:20270131T210000Z
+SUMMARY:Purdue WBB @ Indiana
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington\, IN
+DESCRIPTION:Purdue Boilermakers at Indiana Hoosiers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922140/
+ purdue-indiana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Indiana
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922147@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270204T230000Z
+DTEND:20270205T010000Z
+SUMMARY:Purdue WBB vs Maryland (BTN)
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Maryland Terrapins at Purdue Boilermakers\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922147/
+ maryland-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Maryland (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922155@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270207T170000Z
+DTEND:20270207T190000Z
+SUMMARY:Purdue WBB vs Nebraska
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Nebraska Cornhuskers at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922155/
+ nebraska-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Nebraska
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922163@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270211T230000Z
+DTEND:20270212T010000Z
+SUMMARY:Purdue WBB @ Michigan St (BTN)
+LOCATION:Breslin Center\, East Lansing\, MI
+DESCRIPTION:Purdue Boilermakers at Michigan State Spartans\nTV: BTN
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922163/
+ purdue-michigan-st
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Michigan St (BTN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922171@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270214T170000Z
+DTEND:20270214T190000Z
+SUMMARY:Purdue WBB @ Rutgers
+LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
+DESCRIPTION:Purdue Boilermakers at Rutgers Scarlet Knights
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922171/
+ purdue-rutgers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Rutgers
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922176@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270218T000000Z
+DTEND:20270218T020000Z
+SUMMARY:Purdue WBB vs Indiana
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Indiana Hoosiers at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922176/
+ indiana-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Indiana
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922191@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270221T190000Z
+DTEND:20270221T210000Z
+SUMMARY:Purdue WBB @ Iowa
+LOCATION:Carver-Hawkeye Arena\, Iowa City\, IA
+DESCRIPTION:Purdue Boilermakers at Iowa Hawkeyes
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922191/
+ purdue-iowa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Iowa
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922194@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270225T000000Z
+DTEND:20270225T020000Z
+SUMMARY:Purdue WBB @ Ohio State
+LOCATION:Schottenstein Center\, Columbus\, OH
+DESCRIPTION:Purdue Boilermakers at Ohio State Buckeyes
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922194/
+ purdue-ohio-state
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB @ Ohio State
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401922205@purdue-womens-basketball
+DTSTAMP:20261130T162010Z
+DTSTART:20270228T170000Z
+DTEND:20270228T190000Z
+SUMMARY:Purdue WBB vs Northwestern
+LOCATION:Mackey Arena\, West Lafayette\, IN
+DESCRIPTION:Northwestern Wildcats at Purdue Boilermakers
+URL:https://www.espn.com/womens-college-basketball/game/_/gameId/401922205/
+ northwestern-purdue
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purdue WBB vs Northwestern
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

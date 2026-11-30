@@ -1,0 +1,449 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USMNT
+X-WR-CALDESC:USMNT
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-735335@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250622T230000Z
+DTEND:20250623T010000Z
+SUMMARY:USMNT vs Haiti (W 2-1)
+LOCATION:AT&T Stadium\, Arlington\, Texas\, USA
+DESCRIPTION:Haiti at United States\nTV: Fox\, ViX\, TUDN
+URL:https://www.espn.com/soccer/match/_/gameId/735335/haiti-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Haiti (W 2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735342@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250629T230000Z
+DTEND:20250630T010000Z
+SUMMARY:USMNT vs Costa Rica (W 2-2)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, Minnesota\, USA
+DESCRIPTION:United States advance 4-3 on penalties\nCosta Rica at United St
+ ates\nTV: Fox\, Universo\, TUDN
+URL:https://www.espn.com/soccer/match/_/gameId/735342/costa-rica-united-sta
+ tes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Costa Rica (W 2-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735346@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250702T230000Z
+DTEND:20250703T010000Z
+SUMMARY:USMNT vs Guatemala (W 2-1)
+LOCATION:Energizer Park\, St. Louis\, Missouri\, USA
+DESCRIPTION:Guatemala at United States\nTV: FS1\, Univision\, TUDN
+URL:https://www.espn.com/soccer/match/_/gameId/735346/guatemala-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Guatemala (W 2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735348@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250706T230000Z
+DTEND:20250707T010000Z
+SUMMARY:USMNT vs Mexico (L 1-2)
+LOCATION:NRG Stadium\, Houston\, Texas\, USA
+DESCRIPTION:Mexico at United States\nTV: Fox
+URL:https://www.espn.com/soccer/match/_/gameId/735348/mexico-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Mexico (L 1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735765@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250906T210000Z
+DTEND:20250906T230000Z
+SUMMARY:USMNT vs South Korea (L 0-2)
+LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey\, USA
+DESCRIPTION:South Korea at United States\nTV: TNT\, Tele\, Universo\, HBO M
+ ax\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/735765/south-korea-united-st
+ ates
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs South Korea (L 0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-735766@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20250909T233000Z
+DTEND:20250910T013000Z
+SUMMARY:USMNT vs Japan (W 2-0)
+LOCATION:ScottsMiracle-Gro Field\, Columbus\, Ohio\, USA
+DESCRIPTION:Japan at United States\nTV: TNT\, Tele\, Universo\, HBO Max\, P
+ eacock
+URL:https://www.espn.com/soccer/match/_/gameId/735766/japan-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Japan (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-753161@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251011T003000Z
+DTEND:20251011T023000Z
+SUMMARY:USMNT vs Ecuador (T 1-1)
+LOCATION:Q2 Stadium\, Austin\, Texas\, USA
+DESCRIPTION:Ecuador at United States\nTV: TNT\, truTV\, Universo\, Peacock\
+ , HBO Max
+URL:https://www.espn.com/soccer/match/_/gameId/753161/ecuador-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Ecuador (T 1-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-753162@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251015T010000Z
+DTEND:20251015T030000Z
+SUMMARY:USMNT vs Australia (W 2-1)
+LOCATION:Dick's Sporting Goods Park\, Commerce City\, Colorado\, USA
+DESCRIPTION:Australia at United States\nTV: TNT\, Universo\, Peacock\, HBO 
+ Max
+URL:https://www.espn.com/soccer/match/_/gameId/753162/australia-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Australia (W 2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-758376@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251115T220000Z
+DTEND:20251116T000000Z
+SUMMARY:USMNT vs Paraguay (W 2-1)
+LOCATION:Subaru Park\, Chester\, Pennsylvania\, USA
+DESCRIPTION:Paraguay at United States\nTV: TNT\, HBO Max\, Tele\, Universo\
+ , Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/758376/paraguay-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Paraguay (W 2-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-758377@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20251119T000000Z
+DTEND:20251119T020000Z
+SUMMARY:USMNT vs Uruguay (W 5-1)
+LOCATION:Raymond James Stadium\, Tampa\, Florida\, USA
+DESCRIPTION:Uruguay at United States\nTV: TNT\, truTV\, HBO Max\, Universo\
+ , Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/758377/uruguay-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Uruguay (W 5-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-762258@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260328T193000Z
+DTEND:20260328T213000Z
+SUMMARY:USMNT vs Belgium (L 2-5)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia\, USA
+DESCRIPTION:Belgium at United States\nTV: TNT\, truTV\, Tele\, Universo\, H
+ BO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/762258/belgium-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Belgium (L 2-5)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-762259@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260331T230000Z
+DTEND:20260401T010000Z
+SUMMARY:USMNT vs Portugal (L 0-2)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia\, USA
+DESCRIPTION:Portugal at United States\nTV: TNT\, truTV\, Tele\, Universo\, 
+ HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/762259/portugal-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Portugal (L 0-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-762592@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260531T193000Z
+DTEND:20260531T213000Z
+SUMMARY:USMNT vs Senegal (W 3-2)
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina\, USA
+DESCRIPTION:Senegal at United States\nTV: TBS\, Tele\, Universo\, HBO Max\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/762592/senegal-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Senegal (W 3-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-762260@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260606T183000Z
+DTEND:20260606T203000Z
+SUMMARY:USMNT vs Germany (L 1-2)
+LOCATION:Soldier Field\, Chicago\, Illinois\, USA
+DESCRIPTION:Germany at United States\nTV: TBS\, Tele\, Universo\, HBO Max\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/762260/germany-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Germany (L 1-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-760417@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260613T010000Z
+DTEND:20260613T030000Z
+SUMMARY:USMNT vs Paraguay (W 4-1)
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:Paraguay at United States\nTV: Fox\, Tele\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/760417/paraguay-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Paraguay (W 4-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-760442@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260619T190000Z
+DTEND:20260619T210000Z
+SUMMARY:USMNT vs Australia (W 2-0)
+LOCATION:Lumen Field\, Seattle\, Washington\, USA
+DESCRIPTION:Australia at United States\nTV: Fox\, Tele\, FOX One
+URL:https://www.espn.com/soccer/match/_/gameId/760442/australia-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Australia (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-760470@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260626T020000Z
+DTEND:20260626T040000Z
+SUMMARY:USMNT @ Türkiye (L 2-3)
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:United States at Türkiye\nTV: Fox\, Tele\, FOX One
+URL:https://www.espn.com/soccer/match/_/gameId/760470/united-states-turkiye
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT @ Türkiye (L 2-3)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-760494@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260702T000000Z
+DTEND:20260702T020000Z
+SUMMARY:USMNT vs Bosnia-Herz (W 2-0)
+LOCATION:Levi's Stadium\, Santa Clara\, California\, USA
+DESCRIPTION:Bosnia-Herzegovina at United States\nTV: Fox\, Tele\, FOX One
+URL:https://www.espn.com/soccer/match/_/gameId/760494/bosnia-herzegovina-un
+ ited-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Bosnia-Herz (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-760507@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260707T000000Z
+DTEND:20260707T020000Z
+SUMMARY:USMNT vs Belgium (L 1-4)
+LOCATION:Lumen Field\, Seattle\, Washington\, USA
+DESCRIPTION:Belgium at United States\nTV: Fox\, Tele\, FOX One
+URL:https://www.espn.com/soccer/match/_/gameId/760507/belgium-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Belgium (L 1-4)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401905203@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260926T203000Z
+DTEND:20260926T223000Z
+SUMMARY:USMNT vs Peru (W 4-1)
+LOCATION:Inter&Co Stadium\, Orlando\, Florida\, USA
+DESCRIPTION:Peru at United States\nTV: TNT\, truTV\, HBO Max\, Tele\, Unive
+ rso\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401905203/peru-united-states
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Peru (W 4-1)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401905189@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20260930T000000Z
+DTEND:20260930T020000Z
+SUMMARY:USMNT vs Chile (W 4-2)
+LOCATION:Energizer Park\, St. Louis\, Missouri\, USA
+DESCRIPTION:Chile at United States\nTV: TNT\, truTV\, HBO Max\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401905189/chile-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Chile (W 4-2)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401905202@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261004T020000Z
+DTEND:20261004T040000Z
+SUMMARY:USMNT vs Mexico (W 3-0)
+LOCATION:State Farm Stadium\, Glendale\, Arizona\, USA
+DESCRIPTION:Mexico at United States\nTV: TNT\, HBO Max\, Tele\, Universo\, 
+ Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401905202/mexico-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Mexico (W 3-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401905188@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261007T000000Z
+DTEND:20261007T020000Z
+SUMMARY:USMNT vs Canada (W 1-0)
+LOCATION:Allianz Field\, Saint Paul\, Minnesota\, USA
+DESCRIPTION:Canada at United States\nTV: TNT\, truTV\, HBO Max\, Tele\, Uni
+ verso\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401905188/canada-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Canada (W 1-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929710@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261114T213000Z
+DTEND:20261114T233000Z
+SUMMARY:USMNT @ Haiti (W 6-0)
+LOCATION:Nu Stadium\, Miami\, Florida\, USA
+DESCRIPTION:1st Leg\nUnited States at Haiti\nTV: TBS\, truTV\, Universo\, H
+ BO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401929710/united-states-hait
+ i
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT @ Haiti (W 6-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401929766@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261118T000000Z
+DTEND:20261118T020000Z
+SUMMARY:USMNT vs Haiti (W 2-0)
+LOCATION:TQL Stadium\, Cincinnati\, Ohio\, USA
+DESCRIPTION:2nd Leg - United States win 8-0 on aggregate\nHaiti at United S
+ tates\nTV: TBS\, truTV\, Universo\, HBO Max\, Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-state
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Haiti (W 2-0)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401930977@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:USMNT vs Jamaica (TNT / HBO Max / Tele / Universo / Peacock)
+LOCATION:Chase Stadium\, Fort Lauderdale\, Florida\, USA
+DESCRIPTION:Jamaica at United States\nTV: TNT\, HBO Max\, Tele\, Universo\,
+  Peacock
+URL:https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-sta
+ tes
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Jamaica (TNT / HBO Max / Tele / Universo / Peacock)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401935564@usmnt
+DTSTAMP:20261130T162010Z
+DTSTART:20270326T021500Z
+DTEND:20270326T041500Z
+SUMMARY:USMNT vs Mexico
+LOCATION:SoFi Stadium\, Inglewood\, California\, USA
+DESCRIPTION:Mexico at United States
+URL:https://www.espn.com/soccer/match/_/gameId/401935564/mexico-united-stat
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USMNT vs Mexico
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
