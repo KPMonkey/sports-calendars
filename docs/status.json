@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:03:00+00:00",
+  "updated": "2026-12-04T10:43:12+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -62,8 +62,8 @@
       "events": 50
     },
     "indycar": {
-      "ok": false,
-      "error": "no races from indycar.com"
+      "ok": true,
+      "events": 36
     },
     "f1": {
       "ok": true,
