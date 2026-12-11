@@ -7,4 +7,720 @@ X-WR-CALNAME:FIFA Women's World Cup 2027
 X-WR-CALDESC:FIFA Women's World Cup 2027
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401940797@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+TRANSP:TRANSPARENT
+SUMMARY:WWC: New Zealand @ Brazil
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:New Zealand at Brazil\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940797/new-zealand-brazil
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940763@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Morocco @ England
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Morocco at England\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940763/morocco-england
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940764@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ North Korea
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:TBD Away at North Korea\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940764/tbd-away-north-kor
+ ea
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940796@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Denmark @ Colombia
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:Denmark at Colombia\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940796/denmark-colombia
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940773@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ Italy
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:TBD Away at Italy\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940773/tbd-away-italy
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940774@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+SUMMARY:WWC: China @ Canada
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:China at Canada\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940774/china-canada
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940775@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Argentina @ Malawi
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Argentina at Malawi\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940775/argentina-malawi
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940816@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Australia @ Spain
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:Australia at Spain\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940816/australia-spain
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940772@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ Germany
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:TBD Away at Germany\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940772/tbd-away-germany
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940805@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Norway @ South Korea
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Norway at South Korea\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940805/norway-south-korea
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940826@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Jamaica @ Cameroon
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:Jamaica at Cameroon\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940826/jamaica-cameroon
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940827@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Iceland @ France
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:Iceland at France\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940827/iceland-france
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940824@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Algeria @ Netherlands
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:Algeria at Netherlands\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940824/algeria-netherland
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940825@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Mexico @ Japan
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:Mexico at Japan\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940825/mexico-japan
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940840@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Philippines @ USA
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Philippines at United States\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940840/philippines-united
+ -states
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940762@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+SUMMARY:WWC: New Zealand @ TBD Home
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:New Zealand at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940762/new-zealand-tbd-ho
+ me
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940795@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+SUMMARY:WWC: North Korea @ Brazil
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:North Korea at Brazil\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940795/north-korea-brazil
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940815@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Sweden @ Rep Ireland
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:Sweden at Republic of Ireland\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940815/sweden-republic-of
+ -ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940761@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Colombia @ England
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:Colombia at England\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940761/colombia-england
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940794@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Morocco @ Denmark
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Morocco at Denmark\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940794/morocco-denmark
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940800@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Malawi @ Spain
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:Malawi at Spain\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940800/malawi-spain
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940771@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+TRANSP:TRANSPARENT
+SUMMARY:WWC: China @ TBD Home
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:China at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940771/china-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940798@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Australia @ Argentina
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Australia at Argentina\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940798/australia-argentin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940799@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Italy @ Canada
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:Italy at Canada\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940799/italy-canada
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940804@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+SUMMARY:WWC: South Korea @ Germany
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:South Korea at Germany\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940804/south-korea-german
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940822@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ Norway
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:TBD Away at Norway\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940822/tbd-away-norway
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940823@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Cameroon @ France
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:Cameroon at France\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940823/cameroon-france
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940803@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Mexico @ Algeria
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:Mexico at Algeria\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940803/mexico-algeria
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940820@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Iceland @ Jamaica
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Iceland at Jamaica\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940820/iceland-jamaica
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940821@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Netherlands @ Japan
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:Netherlands at Japan\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940821/netherlands-japan
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940760@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:WWC: North Korea @ New Zealand
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:North Korea at New Zealand\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940760/north-korea-new-ze
+ aland
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940783@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Brazil @ TBD Home
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Brazil at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940783/brazil-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940814@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Philippines @ Sweden
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:Philippines at Sweden\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940814/philippines-sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940839@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Rep Ireland @ USA
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:Republic of Ireland at United States\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940839/republic-of-irelan
+ d-united-states
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940767@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Colombia @ Morocco
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:Colombia at Morocco\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940767/colombia-morocco
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940768@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+TRANSP:TRANSPARENT
+SUMMARY:WWC: England @ Denmark
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:England at Denmark\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940768/england-denmark
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940769@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Malawi @ Australia
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Malawi at Australia\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940769/malawi-australia
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940770@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Spain @ Argentina
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:Spain at Argentina\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940770/spain-argentina
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940765@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Italy @ China
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Italy at China\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940765/italy-china
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940766@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Canada  @ TBD Home
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:Canada at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940766/canada-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940802@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:WWC: France @ Jamaica
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:France at Jamaica\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940802/france-jamaica
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940817@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Cameroon @ Iceland
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:Cameroon at Iceland\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940817/cameroon-iceland
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940818@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:WWC: South Korea @ TBD Home
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:South Korea at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940818/south-korea-tbd-ho
+ me
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940819@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Germany @ Norway
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:Germany at Norway\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940819/germany-norway
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940801@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Japan @ Algeria
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:Japan at Algeria\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940801/japan-algeria
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940813@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:WWC: USA @ Sweden
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:United States at Sweden\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940813/united-states-swed
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940837@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Netherlands @ Mexico
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:Netherlands at Mexico\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940837/netherlands-mexico
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940838@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+TRANSP:TRANSPARENT
+SUMMARY:WWC: Rep Ireland @ Philippines
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:Republic of Ireland at Philippines\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940838/republic-of-irelan
+ d-philippines
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940811@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena de Pernambuco\, Recife\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940811/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940812@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940812/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940810@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940810/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940836@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940836/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940809@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio Beira-Rio\, Porto Alegre\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940809/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940835@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena Fonte Nova\, Salvador\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940835/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940833@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940833/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940834@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940834/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940831@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940831/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940832@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio Mineirão\, Belo Horizonte\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940832/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940808@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940808/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940830@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940830/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940807@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940807/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940806@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940806/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940829@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Neo Química Arena\, Sao Paulo\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940829/tbd-away-tbd-home
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401940828@womens-world-cup-2027
+DTSTAMP:20261211T205927Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:WWC: TBD Away @ TBD Home
+LOCATION:Estadio do Maracana\, Rio de Janeiro\, Brazil
+DESCRIPTION:TBD Away at TBD Home\nStart time TBD
+URL:https://www.espn.com/soccer/match/_/gameId/401940828/tbd-away-tbd-home
+END:VEVENT
 END:VCALENDAR

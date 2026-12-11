@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:College Football Playoff
+X-WR-CALDESC:College Football Playoff
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401874295@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20261219T010000Z
+DTEND:20261219T043000Z
+SUMMARY:CFP First Round: Indiana @ BYU (ESPN)
+LOCATION:LaVell Edwards Stadium\, Provo\, UT
+DESCRIPTION:College Football Playoff First Round Game\nIndiana Hoosiers at 
+ BYU Cougars\nTV: ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
+ yu
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP First Round: Indiana @ BYU (ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874296@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20261219T170000Z
+DTEND:20261219T203000Z
+SUMMARY:CFP First Round: Iowa @ Tennessee (ABC / ESPN)
+LOCATION:Neyland Stadium\, Knoxville\, TN
+DESCRIPTION:College Football Playoff First Round Game\nIowa Hawkeyes at Ten
+ nessee Volunteers\nTV: ABC\, ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
+ essee
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP First Round: Iowa @ Tennessee (ABC / ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874297@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20261219T203000Z
+DTEND:20261220T000000Z
+SUMMARY:CFP First Round: Boise St @ Texas (TNT)
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+DESCRIPTION:College Football Playoff First Round Game\nBoise State Broncos 
+ at Texas Longhorns\nTV: TNT
+URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
+ texas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP First Round: Boise St @ Texas (TNT)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874298@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20261220T003000Z
+DTEND:20261220T040000Z
+SUMMARY:CFP First Round: Texas Tech @ Miami (TNT)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:College Football Playoff First Round Game\nTexas Tech Red Raide
+ rs at Miami Hurricanes\nTV: TNT
+URL:https://www.espn.com/college-football/game/_/gameId/401874298/texas-tec
+ h-miami
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP First Round: Texas Tech @ Miami (TNT)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874299@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20261231T003000Z
+DTEND:20261231T040000Z
+SUMMARY:CFP Quarterfinal at the Vrbo Fiesta Bowl: TBD vs Utah (TNT)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n
+ TBD at Utah Utes\nTV: TNT
+URL:https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Quarterfinal at the Vrbo Fiesta Bowl: TBD vs Utah (TNT)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874320@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270101T170000Z
+DTEND:20270101T203000Z
+SUMMARY:CFP Quarterfinal at the Goodyear Cotton Bowl Classic: TBD vs Notre 
+ Dame (TNT)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:College Football Playoff Quarterfinal at the Goodyear Cotton Bo
+ wl Classic\nTBD at Notre Dame Fighting Irish\nTV: TNT
+URL:https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre
+ -dame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Quarterfinal at the Goodyear Cotton Bowl Classic: TBD vs No
+ tre Dame (TNT)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874342@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270101T210000Z
+DTEND:20270102T003000Z
+SUMMARY:CFP Quarterfinal at the Chick-fil-A Peach Bowl: TBD vs Georgia (ABC
+  / ESPN)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:College Football Playoff Quarterfinal at the Chick-fil-A Peach 
+ Bowl\nTBD at Georgia Bulldogs\nTV: ABC\, ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georg
+ ia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Quarterfinal at the Chick-fil-A Peach Bowl: TBD vs Georgia 
+ (ABC / ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874321@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270102T010000Z
+DTEND:20270102T043000Z
+SUMMARY:CFP Quarterfinal at the Rose Bowl Presented by Prudential: TBD vs W
+ ake Forest (ESPN)
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:College Football Playoff Quarterfinal at the Rose Bowl Presente
+ d by Prudential\nTBD at Wake Forest Demon Deacons\nTV: ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/tbd-wake-
+ forest
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Quarterfinal at the Rose Bowl Presented by Prudential: TBD 
+ vs Wake Forest (ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874300@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270115T003000Z
+DTEND:20270115T040000Z
+SUMMARY:CFP Semifinal at the Capital One Orange Bowl: TBD vs TBD (TNT)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:College Football Playoff Semifinal at the Capital One Orange Bo
+ wl\nTBD at TBD\nTV: TNT
+URL:https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Semifinal at the Capital One Orange Bowl: TBD vs TBD (TNT)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874301@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270116T003000Z
+DTEND:20270116T040000Z
+SUMMARY:CFP Semifinal at the Allstate Sugar Bowl: TBD vs TBD (ABC / ESPN)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:College Football Playoff Semifinal at the Allstate Sugar Bowl\n
+ TBD at TBD\nTV: ABC\, ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874301/tbd-tbd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP Semifinal at the Allstate Sugar Bowl: TBD vs TBD (ABC / ESP
+ N)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874322@college-football-playoff
+DTSTAMP:20261211T205927Z
+DTSTART:20270126T003000Z
+DTEND:20270126T040000Z
+SUMMARY:CFP National Championship Presented by AT&T: TBD vs TBD (ABC / ESPN
+ )
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:College Football Playoff National Championship Presented by AT&
+ T\nTBD at TBD\nTV: ABC\, ESPN
+URL:https://www.espn.com/college-football/game/_/gameId/401874322/tbd-tbd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP National Championship Presented by AT&T: TBD vs TBD (ABC / 
+ ESPN)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

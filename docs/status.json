@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:35:02+00:00",
+  "updated": "2026-12-11T20:59:27+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -12,6 +12,10 @@
     "nfl-playoffs": {
       "ok": true,
       "events": 13
+    },
+    "college-football-playoff": {
+      "ok": true,
+      "events": 11
     },
     "purdue-football": {
       "ok": true,
@@ -39,7 +43,7 @@
     },
     "uswnt": {
       "ok": true,
-      "events": 32
+      "events": 35
     },
     "concacaf-nations-league": {
       "ok": true,
@@ -47,7 +51,7 @@
     },
     "womens-world-cup-2027": {
       "ok": true,
-      "events": 0
+      "events": 64
     },
     "nascar-cup": {
       "ok": true,
