@@ -202,6 +202,10 @@ def espn_league_events(feed):
         if any(x.lower() in ev.get("name", "").lower() for x in feed.get("exclude", [])):
             continue
         comp = (ev.get("competitions") or [{}])[0]
+        if feed.get("include_note"):  # keep only games whose note matches, e.g. CFP games
+            notes = " ".join(n.get("headline") or "" for n in comp.get("notes") or [])
+            if feed["include_note"].lower() not in notes.lower():
+                continue
         start = datetime.fromisoformat(ev["date"].replace("Z", "+00:00"))
         prefix = feed.get("prefix", "")
         if feed.get("primetime"):
@@ -213,6 +217,8 @@ def espn_league_events(feed):
             note = next((n.get("headline") for n in comp.get("notes") or []
                          if n.get("headline")), "")
             prefix = note or prefix
+            for a, b in feed.get("note_replace", []):
+                prefix = prefix.replace(a, b)
         out.append(espn_event(ev, dict(feed, prefix=prefix), comp=comp))
     if not out and not feed.get("allow_empty"):
         raise RuntimeError("no events from ESPN scoreboard")

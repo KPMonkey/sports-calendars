@@ -6,6 +6,7 @@ and publishes them to GitHub Pages: **https://kpmonkey.github.io/sports-calendar
 | Feed | Source |
 |---|---|
 | Miami Dolphins | ESPN |
+| College Football Playoff | ESPN |
 | Purdue Football, Men's Basketball, Volleyball | ESPN |
 | Purdue Women's Soccer | purduesports.com |
 | USMNT, USWNT | ESPN |
