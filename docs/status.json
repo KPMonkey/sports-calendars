@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:46:24+00:00",
+  "updated": "2026-12-11T13:35:02+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "purdue-volleyball": {
       "ok": true,
-      "events": 30
+      "events": 32
     },
     "purdue-womens-soccer": {
       "ok": true,
