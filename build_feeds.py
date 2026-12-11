@@ -72,6 +72,24 @@ def espn_events(feed):
         team_id = str((data.get("team") or {}).get("id") or team_id)  # "mia" -> "15"
         for ev in data.get("events", []):
             raw[ev["id"]] = ev
+    # ESPN's team schedule is slow to add tournament games (conference and NCAA
+    # brackets), so also scan the league scoreboard day by day around today.
+    scan = feed.get("scoreboard_scan")
+    if scan:
+        board = f"{ESPN}{feed['espn_path']}/scoreboard"
+        today = datetime.now(EASTERN).date()
+        for off in range(-scan.get("days_back", 7), scan.get("days_ahead", 14) + 1):
+            day = today + timedelta(days=off)
+            extra = scan.get("params", "")
+            try:
+                data = fetch(f"{board}?dates={day:%Y%m%d}" + (f"&{extra}" if extra else ""))
+            except Exception as e:
+                print(f"  ! {feed['slug']}: scoreboard {day} failed: {e}")
+                continue
+            for ev in data.get("events", []):
+                comps = (ev.get("competitions") or [{}])[0].get("competitors", [])
+                if any(str(c.get("id") or c.get("team", {}).get("id")) == team_id for c in comps):
+                    raw.setdefault(ev["id"], ev)
     if not raw:
         raise RuntimeError("no events from ESPN")
 
