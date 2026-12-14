@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:21:14+00:00",
+  "updated": "2026-12-14T01:11:00+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -18,8 +18,8 @@
       "events": 11
     },
     "purdue-football": {
-      "ok": true,
-      "events": 12
+      "ok": false,
+      "error": "no events from ESPN"
     },
     "purdue-mens-basketball": {
       "ok": true,
@@ -39,7 +39,7 @@
     },
     "usmnt": {
       "ok": true,
-      "events": 27
+      "events": 26
     },
     "uswnt": {
       "ok": true,
