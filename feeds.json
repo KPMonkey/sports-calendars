@@ -18,6 +18,7 @@
     {"slug": "nascar-oreilly", "name": "NASCAR O'Reilly Auto Parts Series", "prefix": "O'Reilly", "source": "nascar", "series_id": 2, "hours": 2.5},
     {"slug": "nascar-truck", "name": "NASCAR Craftsman Truck Series", "prefix": "Truck", "source": "nascar", "series_id": 3, "hours": 2},
     {"slug": "indycar", "name": "IndyCar", "prefix": "IndyCar", "source": "indycar", "hours": 2.5},
-    {"slug": "f1", "name": "Formula 1", "prefix": "F1", "source": "espn_sessions", "espn_path": "racing/f1", "hours": 2}
+    {"slug": "f1", "name": "Formula 1", "prefix": "F1", "source": "espn_sessions", "espn_path": "racing/f1", "hours": 2},
+    {"slug": "pokemon-go", "name": "Pokémon GO Events", "prefix": "PoGO", "source": "pogo", "exclude_types": ["go-battle-league", "season"]}
   ]
 }

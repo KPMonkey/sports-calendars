@@ -413,7 +413,43 @@ def indycar_events(feed):
     return out
 
 
-SOURCES = {"espn": espn_events, "espn_league": espn_league_events,
+# ---------------------------------------------------------------- Pokémon GO (LeekDuck)
+
+def pogo_events(feed):
+    """LeekDuck's event list, via the ScrapedDuck JSON mirror of leekduck.com/events.
+    Most Pokémon GO events run on local time, so those are written as floating
+    times (e.g. Community Day 2-5 PM wherever you are)."""
+    data = fetch("https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.min.json")
+    skip = set(feed.get("exclude_types", []))
+    out = []
+    for e in data:
+        if not e.get("start") or e.get("eventType") in skip:
+            continue
+
+        def parse(v):
+            d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+            return d if v.endswith("Z") else d.replace(tzinfo=None)
+
+        start = parse(e["start"])
+        end = parse(e["end"]) if e.get("end") else start + timedelta(hours=1)
+        if (start.tzinfo is None) != (end.tzinfo is None):
+            end = end.replace(tzinfo=start.tzinfo)
+        days = (end - start).total_seconds() / 86400
+        heading = e.get("heading") or ""
+        name = e.get("name", "").strip()
+        title = name if heading.lower() in name.lower() or heading == "Event" else f"{heading}: {name}"
+        ev = make_event(f"leekduck-{e['eventID']}@{feed['slug']}", f"{feed['prefix']} {title}",
+                        start, description=f"{heading}\n{e.get('link', '')}", url=e.get("link", ""))
+        ev["end"] = end
+        if days > 1:  # multi-day events: the reminder is pointless, the banner is enough
+            ev["no_alarm"] = True
+        out.append(ev)
+    if not out:
+        raise RuntimeError("no events from ScrapedDuck")
+    return out
+
+
+SOURCES = {"pogo": pogo_events, "espn": espn_events, "espn_league": espn_league_events,
            "espn_sessions": espn_racing_sessions, "purdue": purdue_events,
            "nascar": nascar_events, "indycar": indycar_events}
 
@@ -458,8 +494,11 @@ def to_ics(feed, events, stamp, reminder=60):
                       f"DTEND;VALUE=DATE:{d + timedelta(days=1):%Y%m%d}",
                       "TRANSP:TRANSPARENT"]
         else:
-            lines += [f"DTSTART:{utc(ev['start'])}",
-                      f"DTEND:{utc(ev['start'] + timedelta(hours=ev['hours']))}"]
+            end = ev.get("end") or ev["start"] + timedelta(hours=ev["hours"])
+            if ev["start"].tzinfo is None:  # "floating" time: local wherever you are
+                lines += [f"DTSTART:{ev['start']:%Y%m%dT%H%M%S}", f"DTEND:{end:%Y%m%dT%H%M%S}"]
+            else:
+                lines += [f"DTSTART:{utc(ev['start'])}", f"DTEND:{utc(end)}"]
         lines.append(f"SUMMARY:{esc(ev['summary'])}")
         if ev["location"]:
             lines.append(f"LOCATION:{esc(ev['location'])}")
@@ -469,7 +508,7 @@ def to_ics(feed, events, stamp, reminder=60):
             lines.append(f"URL:{ev['url']}")
         if ev["cancelled"]:
             lines.append("STATUS:CANCELLED")
-        elif reminder and not ev["all_day"]:
+        elif reminder and not ev["all_day"] and not ev.get("no_alarm"):
             lines += ["BEGIN:VALARM", "ACTION:DISPLAY",
                       f"DESCRIPTION:{esc(ev['summary'])}",
                       f"TRIGGER:-PT{int(reminder)}M", "END:VALARM"]
