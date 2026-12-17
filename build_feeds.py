@@ -443,7 +443,7 @@ def pogo_events(feed):
         ev = make_event(f"leekduck-{e['eventID']}@{feed['slug']}", f"{feed['prefix']} {title}",
                         start, description=f"{heading}\n{e.get('link', '')}", url=e.get("link", ""))
         ev["end"] = end
-        if days > 1:  # multi-day events: the reminder is pointless, the banner is enough
+        if days > 4 / 24:  # long events (raid rotations, all-day events): no 5 AM alarms
             ev["no_alarm"] = True
         out.append(ev)
     if not out:
