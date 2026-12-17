@@ -437,7 +437,9 @@ def pogo_events(feed):
         days = (end - start).total_seconds() / 86400
         heading = e.get("heading") or ""
         name = e.get("name", "").strip()
-        title = name if heading.lower() in name.lower() or heading == "Event" else f"{heading}: {name}"
+        words = [w.lower().rstrip("s") for w in re.findall(r"\w+", heading) if len(w) > 3]
+        redundant = heading == "Event" or any(w in name.lower() for w in words)
+        title = name if redundant else f"{heading}: {name}"
         ev = make_event(f"leekduck-{e['eventID']}@{feed['slug']}", f"{feed['prefix']} {title}",
                         start, description=f"{heading}\n{e.get('link', '')}", url=e.get("link", ""))
         ev["end"] = end
