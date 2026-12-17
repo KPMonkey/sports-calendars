@@ -434,17 +434,24 @@ def pogo_events(feed):
         end = parse(e["end"]) if e.get("end") else start + timedelta(hours=1)
         if (start.tzinfo is None) != (end.tzinfo is None):
             end = end.replace(tzinfo=start.tzinfo)
-        days = (end - start).total_seconds() / 86400
         heading = e.get("heading") or ""
         name = e.get("name", "").strip()
         words = [w.lower().rstrip("s") for w in re.findall(r"\w+", heading) if len(w) > 3]
         redundant = heading == "Event" or any(w in name.lower() for w in words)
         title = name if redundant else f"{heading}: {name}"
+        desc = [heading]
+        long_event = (end - start) > timedelta(hours=3)
+        if long_event:
+            # Long events (raid rotations, multi-day events) would fill the whole
+            # calendar grid, so show a 1-hour block at the start and put the real
+            # span in the notes.
+            fmt = lambda d: d.strftime("%a %b %-d, %-I:%M %p") + (" UTC" if d.tzinfo else "")
+            desc.append(f"Runs {fmt(start)} – {fmt(end)}" + ("" if start.tzinfo else " (local time)"))
+        desc.append(e.get("link", ""))
         ev = make_event(f"leekduck-{e['eventID']}@{feed['slug']}", f"{feed['prefix']} {title}",
-                        start, description=f"{heading}\n{e.get('link', '')}", url=e.get("link", ""))
-        ev["end"] = end
-        if days > 4 / 24:  # long events (raid rotations, all-day events): no 5 AM alarms
-            ev["no_alarm"] = True
+                        start, description="\n".join(desc), url=e.get("link", ""))
+        ev["end"] = start + timedelta(hours=1) if long_event else end
+        ev["no_alarm"] = long_event  # no 5 AM alarms for all-day raid rotations
         out.append(ev)
     if not out:
         raise RuntimeError("no events from ScrapedDuck")
