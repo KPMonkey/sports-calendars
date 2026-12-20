@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:leekduck-pokemon-x-adidas-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20260925T100000
 DTEND:20260925T110000
 SUMMARY:PoGO adidas × Pokémon Timed Research
@@ -19,7 +19,7 @@ URL:https://leekduck.com/events/pokemon-x-adidas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-duolingo-timed-research-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261117T010000Z
 DTEND:20261117T020000Z
 SUMMARY:PoGO Pokémon GO and Duolingo Timed Research
@@ -29,7 +29,7 @@ URL:https://leekduck.com/events/duolingo-timed-research-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-go-pass-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261201T100000
 DTEND:20261201T110000
 SUMMARY:PoGO GO Pass: December
@@ -39,7 +39,7 @@ URL:https://leekduck.com/events/go-pass-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-shadow-dialga-in-shadow-raids-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261202T060000
 DTEND:20261202T070000
 SUMMARY:PoGO Shadow Dialga in Shadow Raids
@@ -51,7 +51,7 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-choose-your-path-daydream-destinations-2026-12-15@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261215T100000
 DTEND:20261215T110000
 SUMMARY:PoGO Choose Your Path: Daydream Destinations (December 15\, 2026)
@@ -63,7 +63,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-earn-xp-every-day@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261215T100000
 DTEND:20261215T110000
 SUMMARY:PoGO Timed Research: Earn XP Every Day
@@ -73,7 +73,7 @@ URL:https://leekduck.com/events/earn-xp-every-day/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-ho-oh-in-5-star-raid-battles-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261216T060000
 DTEND:20261216T070000
 SUMMARY:PoGO Ho-Oh in 5-star Raid Battles
@@ -84,7 +84,7 @@ URL:https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-skarmory-in-mega-raids-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261216T060000
 DTEND:20261216T070000
 SUMMARY:PoGO Mega Skarmory in Mega Raids
@@ -94,18 +94,8 @@ DESCRIPTION:Raid Battles\nRuns Wed Dec 16\, 6:00 AM – Tue Dec 22\, 10:00
 URL:https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:leekduck-clone-special-raid-day-2026@pokemon-go
-DTSTAMP:20261219T004405Z
-DTSTART:20261219T000000
-DTEND:20261219T010000
-SUMMARY:PoGO Clone Special Raid Day
-DESCRIPTION:Raid Day\nRuns Sat Dec 19\, 12:00 AM – Sat Dec 19\, 11:59 PM 
- (local time)\nhttps://leekduck.com/events/clone-special-raid-day-2026/
-URL:https://leekduck.com/events/clone-special-raid-day-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:leekduck-max-mondays-2026-12-21@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261221T060000
 DTEND:20261221T070000
 SUMMARY:PoGO Dynamax Alolan Sandshrew during Max Monday
@@ -115,7 +105,7 @@ URL:https://leekduck.com/events/max-mondays-2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-winter-holiday-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261222T100000
 DTEND:20261222T110000
 SUMMARY:PoGO Winter Holiday 2026
@@ -125,7 +115,7 @@ URL:https://leekduck.com/events/winter-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-lugia-in-5-star-raid-battles-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261223T060000
 DTEND:20261223T070000
 SUMMARY:PoGO Lugia in 5-star Raid Battles
@@ -136,7 +126,7 @@ URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-glalie-in-mega-raids-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261223T060000
 DTEND:20261223T070000
 SUMMARY:PoGO Mega Glalie in Mega Raids
@@ -147,7 +137,7 @@ URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20261223@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261223T180000
 DTEND:20261223T190000
 SUMMARY:PoGO Lugia Raid Hour
@@ -161,7 +151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2026-12-24@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261224T180000
 DTEND:20261224T190000
 SUMMARY:PoGO Delibird Spotlight Hour
@@ -176,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-holiday-gift-timed-research@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261225T000000
 DTEND:20261225T010000
 SUMMARY:PoGO Holiday Gift Timed Research
@@ -187,7 +177,7 @@ URL:https://leekduck.com/events/holiday-gift-timed-research/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-chingling-hatch-day-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261226T110000
 DTEND:20261226T120000
 SUMMARY:PoGO Chingling Hatch Day
@@ -197,7 +187,7 @@ URL:https://leekduck.com/events/chingling-hatch-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-mondays-2026-12-28@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261228T060000
 DTEND:20261228T070000
 SUMMARY:PoGO Dynamax Magikarp during Max Monday
@@ -207,7 +197,7 @@ URL:https://leekduck.com/events/max-mondays-2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-new-years-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261229T100000
 DTEND:20261229T110000
 SUMMARY:PoGO New Year's 2027
@@ -217,7 +207,7 @@ URL:https://leekduck.com/events/new-years-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-falinks-in-mega-raids-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261230T060000
 DTEND:20261230T070000
 SUMMARY:PoGO Mega Falinks in Mega Raids
@@ -229,7 +219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-tornadus-thundurus-landorus-therian-formes-in-5-star-raid-batt
  les-december-2026@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261230T060000
 DTEND:20261230T070000
 SUMMARY:PoGO Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star
@@ -242,7 +232,7 @@ URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20261230@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261230T180000
 DTEND:20261230T190000
 SUMMARY:PoGO Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
@@ -258,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2026-12-31@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20261231T180000
 DTEND:20261231T190000
 SUMMARY:PoGO Plusle and Minun Spotlight Hour
@@ -273,7 +263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-january-communitydayclassic2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270102T140000
 DTEND:20270102T170000
 SUMMARY:PoGO Treecko Community Day Classic
@@ -288,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-mondays-2027-01-04@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270104T060000
 DTEND:20270104T070000
 SUMMARY:PoGO Dynamax Roggenrola during Max Monday
@@ -298,7 +288,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-go-pass-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270105T100000
 DTEND:20270105T110000
 SUMMARY:PoGO GO Pass: January
@@ -308,7 +298,7 @@ URL:https://leekduck.com/events/go-pass-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-winter-marathon-warming-up-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270105T100000
 DTEND:20270105T110000
 SUMMARY:PoGO Winter Marathon: Warming Up
@@ -318,7 +308,7 @@ URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-latios-in-mega-raids-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270106T060000
 DTEND:20270106T070000
 SUMMARY:PoGO Mega Latios in Mega Raids
@@ -329,7 +319,7 @@ URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-shadow-palkia-in-shadow-raids-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270106T060000
 DTEND:20270106T070000
 SUMMARY:PoGO Shadow Palkia in Shadow Raids
@@ -340,7 +330,7 @@ URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20270106@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270106T180000
 DTEND:20270106T190000
 SUMMARY:PoGO Mega Latios Raid Hour
@@ -354,7 +344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2027-01-07@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270107T180000
 DTEND:20270107T190000
 SUMMARY:PoGO Machop Spotlight Hour
@@ -369,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-froslass-super-mega-raid-day-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270109T140000
 DTEND:20270109T170000
 SUMMARY:PoGO Froslass Super Mega Raid Day
@@ -384,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-mondays-2027-01-11@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270111T060000
 DTEND:20270111T070000
 SUMMARY:PoGO Dynamax Slowpoke during Max Monday
@@ -394,7 +384,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-choose-your-path-daydream-destinations-2027-01-12@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270112T100000
 DTEND:20270112T110000
 SUMMARY:PoGO Choose Your Path: Daydream Destinations (January 12\, 2027)
@@ -406,7 +396,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-latias-in-mega-raids-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270113T060000
 DTEND:20270113T070000
 SUMMARY:PoGO Mega Latias in Mega Raids
@@ -417,7 +407,7 @@ URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20270113@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270113T180000
 DTEND:20270113T190000
 SUMMARY:PoGO Mega Latias Raid Hour
@@ -431,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2027-01-14@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270114T180000
 DTEND:20270114T190000
 SUMMARY:PoGO Shroomish Spotlight Hour
@@ -446,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-january-communityday2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270116T140000
 DTEND:20270116T170000
 SUMMARY:PoGO Charcadet Community Day
@@ -461,7 +451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-gigantamax-inteleon-max-battle-day-makeup@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270117T140000
 DTEND:20270117T170000
 SUMMARY:PoGO [Makeup] Gigantamax Inteleon Max Battle Day
@@ -476,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-mondays-2027-01-18@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270118T060000
 DTEND:20270118T070000
 SUMMARY:PoGO Dynamax Mareanie during Max Monday
@@ -486,7 +476,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-gone-fishing-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270119T100000
 DTEND:20270119T110000
 SUMMARY:PoGO Gone Fishing
@@ -496,7 +486,7 @@ URL:https://leekduck.com/events/gone-fishing-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-mawile-in-mega-raids-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270120T060000
 DTEND:20270120T070000
 SUMMARY:PoGO Mega Mawile in Mega Raids
@@ -508,7 +498,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raikou-entei-suicune-in-5-star-raid-battles-january-2027@pokem
  on-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270120T060000
 DTEND:20270120T070000
 SUMMARY:PoGO Raikou\, Entei\, and Suicune in 5-star Raid Battles
@@ -520,7 +510,7 @@ URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20270120@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270120T180000
 DTEND:20270120T190000
 SUMMARY:PoGO Raikou\, Entei\, and Suicune Raid Hour
@@ -534,7 +524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2027-01-21@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270121T180000
 DTEND:20270121T190000
 SUMMARY:PoGO Goldeen\, Remoraid\, and Finneon Spotlight Hour
@@ -549,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-battle-day-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270123T140000
 DTEND:20270123T170000
 SUMMARY:PoGO Max Battle Day
@@ -564,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-max-mondays-2027-01-25@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270125T060000
 DTEND:20270125T070000
 SUMMARY:PoGO Dynamax Trapinch during Max Monday
@@ -574,7 +564,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-choose-your-path-daydream-destinations-2027-01-26@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270126T100000
 DTEND:20270126T110000
 SUMMARY:PoGO Choose Your Path: Daydream Destinations (January 26\, 2027)
@@ -586,7 +576,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-mega-steelix-in-mega-raids-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270127T060000
 DTEND:20270127T070000
 SUMMARY:PoGO Mega Steelix in Mega Raids
@@ -597,7 +587,7 @@ URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-reshiram-in-5-star-raid-battles-january-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270127T060000
 DTEND:20270127T070000
 SUMMARY:PoGO Reshiram in 5-star Raid Battles
@@ -609,7 +599,7 @@ URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raidhour20270127@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270127T180000
 DTEND:20270127T190000
 SUMMARY:PoGO Reshiram Raid Hour
@@ -623,7 +613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemonspotlighthour2027-01-28@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270128T180000
 DTEND:20270128T190000
 SUMMARY:PoGO Stunky Spotlight Hour
@@ -638,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-super-mega-raid-day-january-30-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270130T140000
 DTEND:20270130T170000
 SUMMARY:PoGO Super Mega Raid Day
@@ -653,7 +643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-february-communityday2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270206T140000
 DTEND:20270206T170000
 SUMMARY:PoGO February Community Day
@@ -668,7 +658,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-raid-day-february-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270213T140000
 DTEND:20270213T170000
 SUMMARY:PoGO Raid Day
@@ -682,7 +672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-choose-your-path-daydream-destinations-2027-02-16@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270216T100000
 DTEND:20270216T110000
 SUMMARY:PoGO Choose Your Path: Daydream Destinations (February 16\, 2027)
@@ -694,7 +684,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270219T010000Z
 DTEND:20270219T020000Z
 SUMMARY:PoGO Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -705,7 +695,7 @@ URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270219T090000Z
 DTEND:20270219T100000Z
 SUMMARY:PoGO Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -717,7 +707,7 @@ URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemon-go-tour-alola-los-angeles-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270219T170000Z
 DTEND:20270219T180000Z
 SUMMARY:PoGO Pokémon GO Tour: Alola - Los Angeles 2027
@@ -728,7 +718,7 @@ URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270220T020000Z
 DTEND:20270220T030000Z
 SUMMARY:PoGO Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
@@ -740,7 +730,7 @@ URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angel
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-pokemon-go-tour-alola-global-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270227T100000
 DTEND:20270227T110000
 SUMMARY:PoGO Pokémon GO Tour: Alola - Global 2027
@@ -751,7 +741,7 @@ URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-minior-showers-eta-aquariids-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270503T170000
 DTEND:20270503T180000
 SUMMARY:PoGO Minior Showers: Eta Aquariids 2027
@@ -761,7 +751,7 @@ URL:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-minior-showers-southern-delta-aquariids-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270728T170000
 DTEND:20270728T180000
 SUMMARY:PoGO Minior Showers: Southern Delta Aquariids 2027
@@ -773,7 +763,7 @@ URL:https://leekduck.com/events/minior-showers-southern-delta-aquariids-202
 END:VEVENT
 BEGIN:VEVENT
 UID:leekduck-minior-showers-perseids-2027@pokemon-go
-DTSTAMP:20261219T004405Z
+DTSTAMP:20261220T152010Z
 DTSTART:20270810T170000
 DTEND:20270810T180000
 SUMMARY:PoGO Minior Showers: Perseids 2027
