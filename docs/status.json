@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:45:50+00:00",
+  "updated": "2026-12-22T16:59:55+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "nfl-primetime": {
       "ok": true,
-      "events": 56
+      "events": 57
     },
     "nfl-playoffs": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "purdue-volleyball": {
       "ok": true,
-      "events": 31
+      "events": 30
     },
     "purdue-womens-soccer": {
       "ok": true,
@@ -75,7 +75,7 @@
     },
     "pokemon-go": {
       "ok": true,
-      "events": 63
+      "events": 62
     }
   }
 }
