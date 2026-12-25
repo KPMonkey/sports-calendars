@@ -1,0 +1,2117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KPMonkey//sports-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NFL Sunday Afternoon (no reminders)
+X-WR-CALDESC:NFL Sunday Afternoon (no reminders)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401872658@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Falcons @ Steelers (13-20)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Atlanta Falcons at Pittsburgh Steelers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872658/falcons-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872659@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Ravens @ Colts (41-23)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Baltimore Ravens at Indianapolis Colts\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872659/ravens-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872660@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Bills @ Texans (36-31)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Buffalo Bills at Houston Texans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872660/bills-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872661@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Bears @ Panthers (59-37)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Chicago Bears at Carolina Panthers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872661/bears-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872922@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Browns @ Jaguars (10-34)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Cleveland Browns at Jacksonville Jaguars\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872922/browns-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872923@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Saints @ Lions (30-31)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New Orleans Saints at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872923/saints-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872924@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Jets @ Titans (23-10)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:New York Jets at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872924/jets-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872925@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T170000Z
+DTEND:20260913T203000Z
+SUMMARY:NFL: Buccaneers @ Bengals (27-33)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tampa Bay Buccaneers at Cincinnati Bengals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872926@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+SUMMARY:NFL: Cardinals @ Chargers (26-14)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Arizona Cardinals at Los Angeles Chargers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872926/cardinals-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872927@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+SUMMARY:NFL: Packers @ Vikings (22-39)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Green Bay Packers at Minnesota Vikings\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872927/packers-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872928@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+SUMMARY:NFL: Dolphins @ Raiders (13-27)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Miami Dolphins at Las Vegas Raiders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872928/dolphins-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872929@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260913T202500Z
+DTEND:20260913T235500Z
+SUMMARY:NFL: Commanders @ Eagles (22-24)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Washington Commanders at Philadelphia Eagles\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872929/commanders-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872933@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Panthers @ Falcons (34-3)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Carolina Panthers at Atlanta Falcons\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872933/panthers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872934@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Bengals @ Texans (20-6)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Cincinnati Bengals at Houston Texans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872934/bengals-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872935@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Browns @ Buccaneers (23-19)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Cleveland Browns at Tampa Bay Buccaneers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872935/browns-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872936@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Packers @ Jets (20-17)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Green Bay Packers at New York Jets\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872936/packers-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872937@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Vikings @ Bears (9-3)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Minnesota Vikings at Chicago Bears\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872937/vikings-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872938@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Saints @ Ravens (24-17)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:New Orleans Saints at Baltimore Ravens\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872938/saints-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872939@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Eagles @ Titans (24-20)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Philadelphia Eagles at Tennessee Titans\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872939/eagles-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872946@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T170000Z
+DTEND:20260920T203000Z
+SUMMARY:NFL: Steelers @ Patriots (3-20)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Pittsburgh Steelers at New England Patriots\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872946/steelers-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872940@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T200500Z
+DTEND:20260920T233500Z
+SUMMARY:NFL: Jaguars @ Broncos (13-20)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Jacksonville Jaguars at Denver Broncos\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872940/jaguars-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872941@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T200500Z
+DTEND:20260920T233500Z
+SUMMARY:NFL: Raiders @ Chargers (26-14)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Las Vegas Raiders at Los Angeles Chargers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872941/raiders-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872942@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T202500Z
+DTEND:20260920T235500Z
+SUMMARY:NFL: Dolphins @ 49ers (13-35)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Miami Dolphins at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872943@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T202500Z
+DTEND:20260920T235500Z
+SUMMARY:NFL: Seahawks @ Cardinals (31-7)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Seattle Seahawks at Arizona Cardinals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872943/seahawks-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872944@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260920T202500Z
+DTEND:20260920T235500Z
+SUMMARY:NFL: Commanders @ Cowboys (20-37)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Washington Commanders at Dallas Cowboys\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872944/commanders-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872949@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Panthers @ Browns (18-21)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Carolina Panthers at Cleveland Browns\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872949/panthers-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872950@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Bengals @ Steelers (27-30)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cincinnati Bengals at Pittsburgh Steelers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872950/bengals-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872951@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Texans @ Colts (17-19)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Houston Texans at Indianapolis Colts\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872951/texans-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872952@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Chiefs @ Dolphins (24-10)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Kansas City Chiefs at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872952/chiefs-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872953@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Chargers @ Bills (16-24)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Los Angeles Chargers at Buffalo Bills\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872953/chargers-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872954@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Jets @ Lions (24-31)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New York Jets at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872954/jets-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872955@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Seahawks @ Commanders (31-33)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Seattle Seahawks at Washington Commanders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872955/seahawks-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872956@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Titans @ Giants (7-12)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Tennessee Titans at New York Giants\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872956/titans-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872957@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T170000Z
+DTEND:20260927T203000Z
+SUMMARY:NFL: Patriots @ Jaguars (6-35)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:New England Patriots at Jacksonville Jaguars\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872957/patriots-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872958@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T200500Z
+DTEND:20260927T233500Z
+SUMMARY:NFL: Cardinals @ 49ers (30-36)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Arizona Cardinals at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872958/cardinals-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872959@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T200500Z
+DTEND:20260927T233500Z
+SUMMARY:NFL: Vikings @ Buccaneers (23-16)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Minnesota Vikings at Tampa Bay Buccaneers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872959/vikings-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872960@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T202500Z
+DTEND:20260927T235500Z
+SUMMARY:NFL: Ravens vs Cowboys (34-31)
+LOCATION:Maracanã Stadium\, Rio De Janeiro\, Brazil
+DESCRIPTION:NFL Rio Game\nBaltimore Ravens at Dallas Cowboys\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872960/ravens-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872961@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20260927T202500Z
+DTEND:20260927T235500Z
+SUMMARY:NFL: Raiders @ Saints (35-27)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Las Vegas Raiders at New Orleans Saints\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872961/raiders-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872965@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T133000Z
+DTEND:20261004T170000Z
+SUMMARY:NFL: Colts vs Commanders (30-13)
+LOCATION:Tottenham Hotspur Stadium\, London\, England
+DESCRIPTION:NFL London Games\nIndianapolis Colts at Washington Commanders\n
+ TV: NFL Net
+URL:https://www.espn.com/nfl/game/_/gameId/401872965/colts-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872966@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Cardinals @ Giants (24-36)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Arizona Cardinals at New York Giants\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872966/cardinals-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872967@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Cowboys @ Texans (34-30)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Dallas Cowboys at Houston Texans\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872967/cowboys-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872968@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Packers @ Buccaneers (17-14)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Green Bay Packers at Tampa Bay Buccaneers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872968/packers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872969@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Jaguars @ Bengals (22-17)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Jacksonville Jaguars at Cincinnati Bengals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872969/jaguars-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872970@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Rams @ Eagles (24-20)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Los Angeles Rams at Philadelphia Eagles\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872970/rams-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872971@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Patriots @ Bills (29-26)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:New England Patriots at Buffalo Bills\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872971/patriots-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872972@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Jets @ Bears (12-23)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New York Jets at Chicago Bears\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872972/jets-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872973@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T170000Z
+DTEND:20261004T203000Z
+SUMMARY:NFL: Titans @ Ravens (18-24)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Tennessee Titans at Baltimore Ravens\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872973/titans-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872974@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T200500Z
+DTEND:20261004T233500Z
+SUMMARY:NFL: Dolphins @ Vikings (10-15)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Miami Dolphins at Minnesota Vikings\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872975@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T202500Z
+DTEND:20261004T235500Z
+SUMMARY:NFL: Broncos @ 49ers (14-24)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Denver Broncos at San Francisco 49ers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872975/broncos-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872976@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T202500Z
+DTEND:20261004T235500Z
+SUMMARY:NFL: Chiefs @ Raiders (30-27)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Kansas City Chiefs at Las Vegas Raiders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872976/chiefs-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872977@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261004T202500Z
+DTEND:20261004T235500Z
+SUMMARY:NFL: Chargers @ Seahawks (23-30)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Los Angeles Chargers at Seattle Seahawks\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872977/chargers-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872981@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T133000Z
+DTEND:20261011T170000Z
+SUMMARY:NFL: Eagles vs Jaguars (17-19)
+LOCATION:Tottenham Hotspur Stadium\, London\, England
+DESCRIPTION:NFL London Games\nPhiladelphia Eagles at Jacksonville Jaguars\n
+ TV: NFL Net
+URL:https://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872982@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Bengals @ Dolphins (31-24)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Cincinnati Bengals at Miami Dolphins\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872983@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Browns @ Jets (12-17)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Cleveland Browns at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872983/browns-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872984@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Texans @ Titans (26-3)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Houston Texans at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872984/texans-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872985@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Colts @ Steelers (22-34)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Indianapolis Colts at Pittsburgh Steelers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872985/colts-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872986@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Raiders @ Patriots (17-45)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Las Vegas Raiders at New England Patriots\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872986/raiders-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872987@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Vikings @ Saints (23-13)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Minnesota Vikings at New Orleans Saints\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872987/vikings-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872988@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Giants @ Commanders (27-27)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:New York Giants at Washington Commanders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872988/giants-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872990@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T170000Z
+DTEND:20261011T203000Z
+SUMMARY:NFL: Bears @ Packers (7-31)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Chicago Bears at Green Bay Packers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872990/bears-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872989@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T200500Z
+DTEND:20261011T233500Z
+SUMMARY:NFL: Broncos @ Chargers (23-17)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Denver Broncos at Los Angeles Chargers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872989/broncos-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872991@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T202500Z
+DTEND:20261011T235500Z
+SUMMARY:NFL: Lions @ Cardinals (45-21)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Detroit Lions at Arizona Cardinals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872991/lions-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872992@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261011T202500Z
+DTEND:20261011T235500Z
+SUMMARY:NFL: 49ers @ Seahawks (32-29)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:San Francisco 49ers at Seattle Seahawks\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872992/49ers-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872996@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T133000Z
+DTEND:20261018T170000Z
+SUMMARY:NFL: Texans vs Jaguars (34-31)
+LOCATION:Wembley Stadium\, London\, England
+DESCRIPTION:NFL London Games\nHouston Texans at Jacksonville Jaguars\nTV: N
+ FL Net
+URL:https://www.espn.com/nfl/game/_/gameId/401872996/texans-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872997@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Ravens @ Browns (10-13)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Baltimore Ravens at Cleveland Browns\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872997/ravens-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872998@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Panthers @ Eagles (25-14)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Carolina Panthers at Philadelphia Eagles\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401872998/panthers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401872999@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Bears @ Falcons (31-23)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Chicago Bears at Atlanta Falcons\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401872999/bears-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873000@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Saints @ Giants (34-27)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:New Orleans Saints at New York Giants\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873000/saints-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873001@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Jets @ Patriots (19-26)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:New York Jets at New England Patriots\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873001/jets-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873002@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Steelers @ Buccaneers (26-19)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Pittsburgh Steelers at Tampa Bay Buccaneers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873002/steelers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873003@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T170000Z
+DTEND:20261018T203000Z
+SUMMARY:NFL: Titans @ Colts (26-20)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Tennessee Titans at Indianapolis Colts\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873003/titans-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873004@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T200500Z
+DTEND:20261018T233500Z
+SUMMARY:NFL: Cardinals @ Rams (18-16)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Arizona Cardinals at Los Angeles Rams\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873004/cardinals-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873005@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T202500Z
+DTEND:20261018T235500Z
+SUMMARY:NFL: Bills @ Raiders (33-30)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Buffalo Bills at Las Vegas Raiders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873005/bills-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873006@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261018T202500Z
+DTEND:20261018T235500Z
+SUMMARY:NFL: Chargers @ Chiefs (6-22)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Los Angeles Chargers at Kansas City Chiefs\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873006/chargers-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873011@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T133000Z
+DTEND:20261025T170000Z
+SUMMARY:NFL: Steelers vs Saints (16-10)
+LOCATION:Stade de France\, Saint-Denis\, France
+DESCRIPTION:NFL Paris Game\nPittsburgh Steelers at New Orleans Saints\nTV: 
+ NFL Net
+URL:https://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873012@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Bengals @ Ravens (35-13)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Cincinnati Bengals at Baltimore Ravens\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873012/bengals-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873013@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Browns @ Titans (27-24)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Cleveland Browns at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873013/browns-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873014@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Colts @ Vikings (10-16)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Indianapolis Colts at Minnesota Vikings\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873014/colts-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873015@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Dolphins @ Jets (28-25)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Miami Dolphins at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873015/dolphins-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873016@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Giants @ Texans (27-21)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:New York Giants at Houston Texans\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873016/giants-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873017@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: 49ers @ Falcons (20-29)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:San Francisco 49ers at Atlanta Falcons\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873017/49ers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873018@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T170000Z
+DTEND:20261025T203000Z
+SUMMARY:NFL: Buccaneers @ Panthers (43-13)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Tampa Bay Buccaneers at Carolina Panthers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873019@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T200500Z
+DTEND:20261025T233500Z
+SUMMARY:NFL: Broncos @ Cardinals (30-16)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Denver Broncos at Arizona Cardinals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873019/broncos-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873020@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T202500Z
+DTEND:20261025T235500Z
+SUMMARY:NFL: Packers @ Lions (17-20)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Green Bay Packers at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873020/packers-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873021@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261025T202500Z
+DTEND:20261025T235500Z
+SUMMARY:NFL: Rams @ Raiders (35-21)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Los Angeles Rams at Las Vegas Raiders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873021/rams-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873024@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Cardinals @ Cowboys (33-30)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Arizona Cardinals at Dallas Cowboys\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873024/cardinals-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873025@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Falcons @ Buccaneers (0-16)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Atlanta Falcons at Tampa Bay Buccaneers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873025/falcons-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873026@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Ravens @ Bills (10-36)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Baltimore Ravens at Buffalo Bills\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873026/ravens-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873027@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Browns @ Steelers (6-27)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cleveland Browns at Pittsburgh Steelers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873027/browns-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873028@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Colts @ Jaguars (7-42)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Indianapolis Colts at Jacksonville Jaguars\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873028/colts-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873029@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Raiders @ Jets (38-33)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Las Vegas Raiders at New York Jets\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873029/raiders-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873030@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Vikings @ Lions (15-19)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Minnesota Vikings at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873030/vikings-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873031@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T180000Z
+DTEND:20261101T213000Z
+SUMMARY:NFL: Titans @ Bengals (36-43)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tennessee Titans at Cincinnati Bengals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873031/titans-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873032@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T210500Z
+DTEND:20261102T003500Z
+SUMMARY:NFL: Chargers @ Rams (9-24)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Los Angeles Chargers at Los Angeles Rams\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873032/chargers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873033@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T212500Z
+DTEND:20261102T005500Z
+SUMMARY:NFL: Chiefs @ Broncos (24-28)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Kansas City Chiefs at Denver Broncos\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873033/chiefs-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873034@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261101T212500Z
+DTEND:20261102T005500Z
+SUMMARY:NFL: Patriots @ Dolphins (24-19)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New England Patriots at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873034/patriots-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873038@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T143000Z
+DTEND:20261108T180000Z
+SUMMARY:NFL: Bengals vs Falcons (34-17)
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DESCRIPTION:NFL Madrid Game\nCincinnati Bengals at Atlanta Falcons\nTV: NFL
+  Net
+URL:https://www.espn.com/nfl/game/_/gameId/401873038/bengals-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873039@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Browns @ Saints (22-23)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Cleveland Browns at New Orleans Saints\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873039/browns-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873040@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Cowboys @ Colts (27-23)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Dallas Cowboys at Indianapolis Colts\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873040/cowboys-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873041@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Broncos @ Panthers (26-21)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Denver Broncos at Carolina Panthers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873041/broncos-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873042@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Lions @ Dolphins (19-9)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Detroit Lions at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873043@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Rams @ Commanders (20-13)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Los Angeles Rams at Washington Commanders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873043/rams-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873044@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Giants @ Eagles (19-11)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:New York Giants at Philadelphia Eagles\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873045@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T180000Z
+DTEND:20261108T213000Z
+SUMMARY:NFL: Jets @ Chiefs (12-35)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:New York Jets at Kansas City Chiefs\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873045/jets-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873046@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T210500Z
+DTEND:20261109T003500Z
+SUMMARY:NFL: Texans @ Chargers (44-22)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Houston Texans at Los Angeles Chargers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873046/texans-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873047@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T212500Z
+DTEND:20261109T005500Z
+SUMMARY:NFL: Raiders @ 49ers (17-38)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Las Vegas Raiders at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873047/raiders-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873048@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T212500Z
+DTEND:20261109T005500Z
+SUMMARY:NFL: Cardinals @ Seahawks (3-17)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Arizona Cardinals at Seattle Seahawks\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873048/cardinals-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873049@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261108T212500Z
+DTEND:20261109T005500Z
+SUMMARY:NFL: Packers @ Patriots (45-27)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Green Bay Packers at New England Patriots\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873049/packers-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873053@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T143000Z
+DTEND:20261115T180000Z
+SUMMARY:NFL: Patriots vs Lions (10-35)
+LOCATION:FC Bayern Munich Stadium\, Munich\, Germany
+DESCRIPTION:NFL Munich Game\nNew England Patriots at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873053/patriots-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873054@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Bills @ Jets (31-12)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Buffalo Bills at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873054/bills-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873055@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Panthers @ Saints (20-17)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Carolina Panthers at New Orleans Saints\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873056@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Texans @ Browns (24-27)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Houston Texans at Cleveland Browns\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873056/texans-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873057@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Jaguars @ Titans (40-23)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Jacksonville Jaguars at Tennessee Titans\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873057/jaguars-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873058@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Chiefs @ Falcons (35-13)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Kansas City Chiefs at Atlanta Falcons\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873058/chiefs-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873059@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Dolphins @ Colts (22-24)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Miami Dolphins at Indianapolis Colts\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873059/dolphins-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873060@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T180000Z
+DTEND:20261115T213000Z
+SUMMARY:NFL: Vikings @ Packers (30-10)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Minnesota Vikings at Green Bay Packers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873060/vikings-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873061@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T210500Z
+DTEND:20261116T003500Z
+SUMMARY:NFL: Rams @ Cardinals (34-6)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Los Angeles Rams at Arizona Cardinals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873061/rams-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873062@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T210500Z
+DTEND:20261116T003500Z
+SUMMARY:NFL: Seahawks @ Raiders (21-13)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Seattle Seahawks at Las Vegas Raiders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873062/seahawks-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873063@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261115T212500Z
+DTEND:20261116T005500Z
+SUMMARY:NFL: 49ers @ Cowboys (46-40)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:San Francisco 49ers at Dallas Cowboys\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873063/49ers-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873067@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Cardinals @ Chiefs (7-34)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Arizona Cardinals at Kansas City Chiefs\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873067/cardinals-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873068@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Ravens @ Panthers (33-35)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Baltimore Ravens at Carolina Panthers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873068/ravens-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873070@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Dolphins @ Bills (9-26)
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Miami Dolphins at Buffalo Bills\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873071@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Saints @ Bears (13-21)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New Orleans Saints at Chicago Bears\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873071/saints-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873072@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Buccaneers @ Lions (21-31)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tampa Bay Buccaneers at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873072/buccaneers-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873073@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Titans @ Cowboys (30-51)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Tennessee Titans at Dallas Cowboys\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873073/titans-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873076@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T180000Z
+DTEND:20261122T213000Z
+SUMMARY:NFL: Steelers @ Eagles (16-19)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Pittsburgh Steelers at Philadelphia Eagles\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873074@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T210500Z
+DTEND:20261123T003500Z
+SUMMARY:NFL: Jets @ Chargers (27-24)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New York Jets at Los Angeles Chargers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873074/jets-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873069@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T212500Z
+DTEND:20261123T005500Z
+SUMMARY:NFL: Jaguars @ Giants (18-23)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Jacksonville Jaguars at New York Giants\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873069/jaguars-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873075@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261122T212500Z
+DTEND:20261123T005500Z
+SUMMARY:NFL: Raiders @ Broncos (24-38)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Las Vegas Raiders at Denver Broncos\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873075/raiders-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873084@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Falcons @ Vikings (14-28)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Atlanta Falcons at Minnesota Vikings\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873085@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Ravens @ Texans (23-26)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Baltimore Ravens at Houston Texans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873085/ravens-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873087@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Saints @ Bengals (9-19)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:New Orleans Saints at Cincinnati Bengals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873088@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Giants @ Colts (34-30)
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:New York Giants at Indianapolis Colts\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873089@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Jets @ Dolphins (23-12)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New York Jets at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873090@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T180000Z
+DTEND:20261129T213000Z
+SUMMARY:NFL: Titans @ Jaguars (20-37)
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Tennessee Titans at Jacksonville Jaguars\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873093@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T210500Z
+DTEND:20261130T003500Z
+SUMMARY:NFL: Patriots @ Chargers (35-10)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New England Patriots at Los Angeles Chargers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873091@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T212500Z
+DTEND:20261130T005500Z
+SUMMARY:NFL: Seahawks @ 49ers (17-20)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Seattle Seahawks at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873092@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261129T212500Z
+DTEND:20261130T005500Z
+SUMMARY:NFL: Commanders @ Cardinals (27-17)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Washington Commanders at Arizona Cardinals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873092/commanders-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873095@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: 49ers @ Giants (33-23)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:San Francisco 49ers at New York Giants\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873097@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Bengals @ Browns (10-27)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Cincinnati Bengals at Cleveland Browns\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873098@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Lions @ Falcons (20-12)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Detroit Lions at Atlanta Falcons\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873099@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Packers @ Saints (33-20)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Green Bay Packers at New Orleans Saints\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873100@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Jaguars @ Bears (9-27)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Jacksonville Jaguars at Chicago Bears\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873101@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Chargers @ Buccaneers (12-20)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Chargers at Tampa Bay Buccaneers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873102@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T180000Z
+DTEND:20261206T213000Z
+SUMMARY:NFL: Commanders @ Titans (20-27)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Washington Commanders at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873103@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T210500Z
+DTEND:20261207T003500Z
+SUMMARY:NFL: Dolphins @ Broncos (10-41)
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Miami Dolphins at Denver Broncos\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873104@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T210500Z
+DTEND:20261207T003500Z
+SUMMARY:NFL: Eagles @ Cardinals (38-39)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Philadelphia Eagles at Arizona Cardinals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873105@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T212500Z
+DTEND:20261207T005500Z
+SUMMARY:NFL: Bills @ Patriots (24-26)
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Buffalo Bills at New England Patriots\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873106@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261206T212500Z
+DTEND:20261207T005500Z
+SUMMARY:NFL: Panthers @ Vikings (17-30)
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Carolina Panthers at Minnesota Vikings\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873110@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Falcons @ Browns (13-27)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Atlanta Falcons at Cleveland Browns\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873111@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Bears @ Dolphins (29-23)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Chicago Bears at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873112@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Broncos @ Jets (24-22)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Denver Broncos at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873113@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Texans @ Commanders (19-22)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Houston Texans at Washington Commanders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873114@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Colts @ Eagles (27-0)
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873115@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Saints @ Panthers (35-52)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:New Orleans Saints at Carolina Panthers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873116@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Buccaneers @ Ravens (33-32)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Tampa Bay Buccaneers at Baltimore Ravens\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873117@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Titans @ Lions (24-31)
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tennessee Titans at Detroit Lions\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873119@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:NFL: Chiefs @ Bengals (20-30)
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Kansas City Chiefs at Cincinnati Bengals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873118@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T210500Z
+DTEND:20261214T003500Z
+SUMMARY:NFL: Chargers @ Raiders (41-18)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Los Angeles Chargers at Las Vegas Raiders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873120@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T212500Z
+DTEND:20261214T005500Z
+SUMMARY:NFL: Rams @ 49ers (12-27)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Los Angeles Rams at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873121@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261213T212500Z
+DTEND:20261214T005500Z
+SUMMARY:NFL: Giants @ Seahawks (10-38)
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:New York Giants at Seattle Seahawks\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873127@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Falcons @ Commanders (22-21)
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Atlanta Falcons at Washington Commanders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873128@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Ravens @ Steelers (13-13)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Baltimore Ravens at Pittsburgh Steelers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873129@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Bengals @ Panthers (20-45)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Cincinnati Bengals at Carolina Panthers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873130@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Browns @ Giants (13-21)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Cleveland Browns at New York Giants\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873131@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Colts @ Titans (14-20)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Indianapolis Colts at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873132@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Jaguars @ Texans (16-10)
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Jacksonville Jaguars at Houston Texans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873133@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Dolphins @ Packers (7-28)
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Miami Dolphins at Green Bay Packers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873134@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T180000Z
+DTEND:20261220T213000Z
+SUMMARY:NFL: Saints @ Buccaneers (32-20)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:New Orleans Saints at Tampa Bay Buccaneers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873135@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T210500Z
+DTEND:20261221T003500Z
+SUMMARY:NFL: Jets @ Cardinals (35-14)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:New York Jets at Arizona Cardinals\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873136@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T212500Z
+DTEND:20261221T005500Z
+SUMMARY:NFL: Cowboys @ Rams (23-30)
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Dallas Cowboys at Los Angeles Rams\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873137@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261220T212500Z
+DTEND:20261221T005500Z
+SUMMARY:NFL: Broncos @ Raiders (31-30)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Denver Broncos at Las Vegas Raiders\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873144@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Panthers @ Steelers (Fox)
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Carolina Panthers at Pittsburgh Steelers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873146@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Buccaneers @ Falcons (CBS)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Tampa Bay Buccaneers at Atlanta Falcons\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873148@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Cardinals @ Saints (Fox)
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Arizona Cardinals at New Orleans Saints\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873149@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Browns @ Ravens (CBS)
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Cleveland Browns at Baltimore Ravens\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873150@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Chargers @ Dolphins (Fox)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Los Angeles Chargers at Miami Dolphins\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873151@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T180000Z
+DTEND:20261227T213000Z
+SUMMARY:NFL: Patriots @ Jets (CBS)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:New England Patriots at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873152@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T210500Z
+DTEND:20261228T003500Z
+SUMMARY:NFL: Titans @ Raiders (Fox)
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Tennessee Titans at Las Vegas Raiders\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873153@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20261227T212500Z
+DTEND:20261228T005500Z
+SUMMARY:NFL: 49ers @ Chiefs (CBS)
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:San Francisco 49ers at Kansas City Chiefs\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873159@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Rams @ Buccaneers (Fox)
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Rams at Tampa Bay Buccaneers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873161@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Bills @ Dolphins (CBS)
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Buffalo Bills at Miami Dolphins\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873162@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Colts @ Browns (Fox)
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Indianapolis Colts at Cleveland Browns\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873163@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Vikings @ Jets (CBS)
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Minnesota Vikings at New York Jets\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873164@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Saints @ Falcons (Fox)
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:New Orleans Saints at Atlanta Falcons\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873165@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Giants @ Cowboys (Fox)
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:New York Giants at Dallas Cowboys\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873166@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Steelers @ Titans (CBS)
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Pittsburgh Steelers at Tennessee Titans\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873167@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T180000Z
+DTEND:20270103T213000Z
+SUMMARY:NFL: Seahawks @ Panthers (CBS)
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Seattle Seahawks at Carolina Panthers\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873167/seahawks-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873168@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T210500Z
+DTEND:20270104T003500Z
+SUMMARY:NFL: Raiders @ Cardinals (CBS)
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Las Vegas Raiders at Arizona Cardinals\nTV: CBS
+URL:https://www.espn.com/nfl/game/_/gameId/401873168/raiders-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873169@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T212500Z
+DTEND:20270104T005500Z
+SUMMARY:NFL: Lions @ Bears (Fox)
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Detroit Lions at Chicago Bears\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873169/lions-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873170@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART:20270103T212500Z
+DTEND:20270104T005500Z
+SUMMARY:NFL: Eagles @ 49ers (Fox)
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nTV: Fox
+URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873172@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Falcons @ Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Flex Game: 1/9 or 1/10\nAtlanta Falcons at Carolina Panthers\nS
+ tart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873172/falcons-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873173@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Bears @ Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Flex Game: 1/9 or 1/10\nChicago Bears at Minnesota Vikings\nSta
+ rt time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873174@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Browns @ Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Flex Game: 1/9 or 1/10\nCleveland Browns at Cincinnati Bengals\
+ nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873174/browns-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873175@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Cowboys @ Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Flex Game: 1/9 or 1/10\nDallas Cowboys at Washington Commanders
+ \nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873175/cowboys-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873176@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Lions @ Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Flex Game: 1/9 or 1/10\nDetroit Lions at Green Bay Packers\nSta
+ rt time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873176/lions-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873177@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Jaguars @ Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Flex Game: 1/9 or 1/10\nJacksonville Jaguars at Indianapolis Co
+ lts\nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873177/jaguars-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873178@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Raiders @ Chiefs
+LOCATION:Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Flex Game: 1/9 or 1/10\nLas Vegas Raiders at Kansas City Chiefs
+ \nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873178/raiders-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873179@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Chargers @ Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Flex Game: 1/9 or 1/10\nLos Angeles Chargers at Denver Broncos\
+ nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873179/chargers-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873180@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Dolphins @ Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Flex Game: 1/9 or 1/10\nMiami Dolphins at New England Patriots\
+ nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873181@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Jets @ Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Flex Game: 1/9 or 1/10\nNew York Jets at Buffalo Bills\nStart t
+ ime TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873181/jets-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873182@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Eagles @ Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Flex Game: 1/9 or 1/10\nPhiladelphia Eagles at New York Giants\
+ nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873183@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Steelers @ Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Flex Game: 1/9 or 1/10\nPittsburgh Steelers at Baltimore Ravens
+ \nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873183/steelers-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873184@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: 49ers @ Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Flex Game: 1/9 or 1/10\nSan Francisco 49ers at Arizona Cardinal
+ s\nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873184/49ers-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873185@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Seahawks @ Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Flex Game: 1/9 or 1/10\nSeattle Seahawks at Los Angeles Rams\nS
+ tart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873185/seahawks-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873186@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Buccaneers @ Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Flex Game: 1/9 or 1/10\nTampa Bay Buccaneers at New Orleans Sai
+ nts\nStart time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873186/buccaneers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401873187@nfl-sunday-afternoon
+DTSTAMP:20261225T155622Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:NFL: Titans @ Texans
+LOCATION:Reliant Stadium\, Houston\, TX
+DESCRIPTION:Flex Game: 1/9 or 1/10\nTennessee Titans at Houston Texans\nSta
+ rt time TBD
+URL:https://www.espn.com/nfl/game/_/gameId/401873187/titans-texans
+END:VEVENT
+END:VCALENDAR

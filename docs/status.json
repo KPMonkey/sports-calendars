@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:38:04+00:00",
+  "updated": "2026-12-25T15:56:22+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -8,6 +8,10 @@
     "nfl-primetime": {
       "ok": true,
       "events": 65
+    },
+    "nfl-sunday-afternoon": {
+      "ok": true,
+      "events": 207
     },
     "nfl-playoffs": {
       "ok": true,
