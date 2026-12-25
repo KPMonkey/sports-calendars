@@ -212,9 +212,12 @@ def espn_league_events(feed):
             local = start.astimezone(EASTERN)
             # Every game not on a Sunday (TNF, MNF, Saturdays, Christmas, etc.),
             # plus Sunday night games.
-            if local.weekday() == 6 and (not ev.get("timeValid", True) or local.hour < 19):
+            sunday_day = local.weekday() == 6 and (not ev.get("timeValid", True)
+                                                   or local.hour < 19)
+            if sunday_day != (feed["primetime"] == "sunday_day"):
                 continue
-            prefix = {3: "TNF", 6: "SNF", 0: "MNF"}.get(local.weekday(), "NFL")
+            prefix = ("NFL" if sunday_day else
+                      {3: "TNF", 6: "SNF", 0: "MNF"}.get(local.weekday(), "NFL"))
         if feed.get("note_in_title"):
             note = next((n.get("headline") for n in comp.get("notes") or []
                          if n.get("headline")), "")
