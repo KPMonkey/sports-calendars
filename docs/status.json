@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:42:35+00:00",
+  "updated": "2026-12-26T01:25:00+00:00",
   "feeds": {
     "miami-dolphins": {
       "ok": true,
@@ -79,7 +79,7 @@
     },
     "pokemon-go": {
       "ok": true,
-      "events": 58
+      "events": 57
     }
   }
 }
